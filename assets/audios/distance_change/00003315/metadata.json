@@ -1,0 +1,319 @@
+{
+  "sample_id": "00003315",
+  "edit_type": "distance_change",
+  "duration": 13.8,
+  "room": "large",
+  "room_dims": {
+    "x": 21,
+    "y": 10,
+    "z": 21
+  },
+  "captions": [
+    "Relocate the Scissors from directly to your left, a moderate distance away to directly to your left, a short distance away, closer to you.",
+    "Bring the Scissors nearer to directly to your left, a short distance away.",
+    "Move the Scissors to directly to your left, a short distance away, closer to you."
+  ],
+  "original_scene": [
+    {
+      "event_id": 1,
+      "class": "Run",
+      "audio_path": "FSDKaggle2019.audio_train_curated/d27a0c15.wav",
+      "audio_duration": 7.53,
+      "position": {
+        "x": 0.89,
+        "y": 0.0,
+        "z": -0.38
+      },
+      "start_time": 4.06,
+      "end_time": 11.59,
+      "gain": 0.9,
+      "domain": "audio"
+    },
+    {
+      "event_id": 2,
+      "class": "Gasp",
+      "audio_path": "FSDKaggle2019.audio_train_curated/50a62cac.wav",
+      "audio_duration": 1.4,
+      "position": {
+        "x": -8.0,
+        "y": 0.0,
+        "z": -5.59
+      },
+      "start_time": 5.36,
+      "end_time": 6.76,
+      "gain": 0.94,
+      "domain": "audio"
+    },
+    {
+      "event_id": 0,
+      "class": "Scissors",
+      "audio_path": "FSDKaggle2019.audio_train_curated/192bacfd.wav",
+      "audio_duration": 2.66,
+      "position": {
+        "x": -4.12,
+        "y": 0.0,
+        "z": 0.65
+      },
+      "start_time": 10.78,
+      "end_time": 13.44,
+      "gain": 0.73,
+      "domain": "audio"
+    }
+  ],
+  "target_scene": [
+    {
+      "event_id": 1,
+      "class": "Run",
+      "audio_path": "FSDKaggle2019.audio_train_curated/d27a0c15.wav",
+      "audio_duration": 7.53,
+      "position": {
+        "x": 0.89,
+        "y": 0.0,
+        "z": -0.38
+      },
+      "start_time": 4.06,
+      "end_time": 11.59,
+      "gain": 0.9,
+      "domain": "audio"
+    },
+    {
+      "event_id": 2,
+      "class": "Gasp",
+      "audio_path": "FSDKaggle2019.audio_train_curated/50a62cac.wav",
+      "audio_duration": 1.4,
+      "position": {
+        "x": -8.0,
+        "y": 0.0,
+        "z": -5.59
+      },
+      "start_time": 5.36,
+      "end_time": 6.76,
+      "gain": 0.94,
+      "domain": "audio"
+    },
+    {
+      "event_id": 0,
+      "class": "Scissors",
+      "audio_path": "FSDKaggle2019.audio_train_curated/192bacfd.wav",
+      "audio_duration": 2.66,
+      "position": {
+        "x": -1.02,
+        "y": 0,
+        "z": 0.16
+      },
+      "start_time": 10.78,
+      "end_time": 13.44,
+      "gain": 0.73,
+      "domain": "audio"
+    }
+  ],
+  "edit_info": {
+    "type": "distance_change",
+    "event": {
+      "event_id": 0,
+      "class": "Scissors",
+      "audio_path": "FSDKaggle2019.audio_train_curated/192bacfd.wav",
+      "audio_duration": 2.66,
+      "position": {
+        "x": -1.02,
+        "y": 0,
+        "z": 0.16
+      },
+      "start_time": 10.78,
+      "end_time": 13.44,
+      "gain": 0.73,
+      "domain": "audio"
+    },
+    "old_position": {
+      "x": -4.12,
+      "y": 0.0,
+      "z": 0.65
+    },
+    "new_position": {
+      "x": -1.02,
+      "y": 0,
+      "z": 0.16
+    },
+    "direction": "closer"
+  },
+  "original_text": "Run in ahead on the right, nearby; Gasp in ahead on the left, a fair distance away; Scissors in directly to your left, a moderate distance away",
+  "target_text": "Run in ahead on the right, nearby; Gasp in ahead on the left, a fair distance away; Scissors in directly to your left, a short distance away",
+  "renderer": "pyroomacoustics",
+  "outputs": [
+    "foa"
+  ],
+  "coordinate_mapping": {
+    "metadata": "+X right, +Y up, -Z front, +Z back",
+    "pyroom": "x right, y back, z up",
+    "metadata_room_dims": "x=length, y=height, z=width",
+    "pyroom_room_dim": "[length, width, height]",
+    "room_position": [
+      "listener_origin.x + metadata.x",
+      "listener_origin.y + metadata.z",
+      "listener_origin.z + metadata.y"
+    ]
+  },
+  "room_dim": [
+    21.0,
+    21.0,
+    10.0
+  ],
+  "listener_origin_pyroom": [
+    10.5,
+    10.5,
+    5.0
+  ],
+  "absorption": 0.8,
+  "max_order": 2,
+  "sound_speed": 343.0,
+  "ir_seconds": 0.35,
+  "ir_trim_ms": 220.0,
+  "late_reverb_start_ms": 20.0,
+  "late_reverb_gain_db": -35.0,
+  "foa_format": "ambiX-like ACN/SN3D order W,Y,Z,X",
+  "foa_method": "pyroom center RIR convolution with analytic direction encoding",
+  "foa_pair_peak_before_save": 0.9013175964355469,
+  "foa_save_scale": 0.988831175224347,
+  "origin_rendered_events": [
+    {
+      "event_id": 1,
+      "class": "Run",
+      "audio_path": "FSDKaggle2019.audio_train_curated/d27a0c15.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/d27a0c15.wav",
+      "start_time": 4.06,
+      "end_time": 11.59,
+      "gain": 0.9,
+      "relative_source_position_replica": [
+        0.8899999856948853,
+        0.0,
+        -0.3799999952316284
+      ],
+      "source_position_pyroom": [
+        11.390000343322754,
+        10.119999885559082,
+        5.0
+      ],
+      "distance_from_listener": 0.9677292704582214,
+      "azimuth_deg_replica_listener": 66.87915126464213,
+      "foa_written_samples": 337669,
+      "foa_peak_before_mix": 0.8197583556175232
+    },
+    {
+      "event_id": 2,
+      "class": "Gasp",
+      "audio_path": "FSDKaggle2019.audio_train_curated/50a62cac.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/50a62cac.wav",
+      "start_time": 5.36,
+      "end_time": 6.76,
+      "gain": 0.94,
+      "relative_source_position_replica": [
+        -8.0,
+        0.0,
+        -5.590000152587891
+      ],
+      "source_position_pyroom": [
+        2.5,
+        4.909999847412109,
+        5.0
+      ],
+      "distance_from_listener": 9.759512901306152,
+      "azimuth_deg_replica_listener": -55.05607422877152,
+      "foa_written_samples": 68290,
+      "foa_peak_before_mix": 0.08796170353889465
+    },
+    {
+      "event_id": 0,
+      "class": "Scissors",
+      "audio_path": "FSDKaggle2019.audio_train_curated/192bacfd.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/192bacfd.wav",
+      "start_time": 10.78,
+      "end_time": 13.44,
+      "gain": 0.73,
+      "relative_source_position_replica": [
+        -4.119999885559082,
+        0.0,
+        0.6499999761581421
+      ],
+      "source_position_pyroom": [
+        6.380000114440918,
+        11.149999618530273,
+        5.0
+      ],
+      "distance_from_listener": 4.170958995819092,
+      "azimuth_deg_replica_listener": -98.96548509561462,
+      "foa_written_samples": 123318,
+      "foa_peak_before_mix": 0.22706149518489838
+    }
+  ],
+  "target_rendered_events": [
+    {
+      "event_id": 1,
+      "class": "Run",
+      "audio_path": "FSDKaggle2019.audio_train_curated/d27a0c15.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/d27a0c15.wav",
+      "start_time": 4.06,
+      "end_time": 11.59,
+      "gain": 0.9,
+      "relative_source_position_replica": [
+        0.8899999856948853,
+        0.0,
+        -0.3799999952316284
+      ],
+      "source_position_pyroom": [
+        11.390000343322754,
+        10.119999885559082,
+        5.0
+      ],
+      "distance_from_listener": 0.9677292704582214,
+      "azimuth_deg_replica_listener": 66.87915126464213,
+      "foa_written_samples": 337669,
+      "foa_peak_before_mix": 0.8197583556175232
+    },
+    {
+      "event_id": 2,
+      "class": "Gasp",
+      "audio_path": "FSDKaggle2019.audio_train_curated/50a62cac.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/50a62cac.wav",
+      "start_time": 5.36,
+      "end_time": 6.76,
+      "gain": 0.94,
+      "relative_source_position_replica": [
+        -8.0,
+        0.0,
+        -5.590000152587891
+      ],
+      "source_position_pyroom": [
+        2.5,
+        4.909999847412109,
+        5.0
+      ],
+      "distance_from_listener": 9.759512901306152,
+      "azimuth_deg_replica_listener": -55.05607422877152,
+      "foa_written_samples": 68290,
+      "foa_peak_before_mix": 0.08796170353889465
+    },
+    {
+      "event_id": 0,
+      "class": "Scissors",
+      "audio_path": "FSDKaggle2019.audio_train_curated/192bacfd.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/192bacfd.wav",
+      "start_time": 10.78,
+      "end_time": 13.44,
+      "gain": 0.73,
+      "relative_source_position_replica": [
+        -1.0199999809265137,
+        0.0,
+        0.1599999964237213
+      ],
+      "source_position_pyroom": [
+        9.479999542236328,
+        10.65999984741211,
+        5.0
+      ],
+      "distance_from_listener": 1.0324727296829224,
+      "azimuth_deg_replica_listener": -98.91492692511133,
+      "foa_written_samples": 122919,
+      "foa_peak_before_mix": 0.9013175964355469
+    }
+  ]
+}

@@ -1,0 +1,2122 @@
+{
+  "sample_id": "00021964",
+  "edit_type": "angle_motion",
+  "duration": 7.7,
+  "room": "large",
+  "room_dims": {
+    "x": 21,
+    "y": 10,
+    "z": 21
+  },
+  "captions": [
+    "Let the Screaming revolve around you from behind on the right to directly in front.",
+    "Make the Screaming swing around from behind on the right to directly in front.",
+    "Make the Screaming move in an arc from behind on the right to directly in front."
+  ],
+  "original_scene": [
+    {
+      "event_id": 0,
+      "class": "Screaming",
+      "audio_path": "FSDKaggle2019.audio_train_curated/8d27b623.wav",
+      "audio_duration": 7.07,
+      "position": {
+        "x": 0.74,
+        "y": 0.0,
+        "z": 0.33
+      },
+      "start_time": 1.48,
+      "end_time": 7.65,
+      "gain": 0.95,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Traffic_noise_and_roadway_noise",
+      "audio_path": "FSDKaggle2019.audio_train_curated/14a60900.wav",
+      "audio_duration": 29.38,
+      "position": {
+        "x": 2.85,
+        "y": 0.0,
+        "z": -2.39
+      },
+      "start_time": 3.48,
+      "end_time": 7.65,
+      "gain": 1.23,
+      "domain": "audio"
+    }
+  ],
+  "target_scene": [
+    {
+      "event_id": 0,
+      "class": "Screaming",
+      "audio_path": "FSDKaggle2019.audio_train_curated/8d27b623.wav",
+      "audio_duration": 7.07,
+      "position": {
+        "x": 0.2,
+        "y": 0,
+        "z": -0.78
+      },
+      "start_time": 1.48,
+      "end_time": 7.65,
+      "gain": 0.95,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Traffic_noise_and_roadway_noise",
+      "audio_path": "FSDKaggle2019.audio_train_curated/14a60900.wav",
+      "audio_duration": 29.38,
+      "position": {
+        "x": 2.85,
+        "y": 0.0,
+        "z": -2.39
+      },
+      "start_time": 3.48,
+      "end_time": 7.65,
+      "gain": 1.23,
+      "domain": "audio"
+    }
+  ],
+  "edit_info": {
+    "type": "angle_motion",
+    "event": {
+      "event_id": 0,
+      "class": "Screaming",
+      "audio_path": "FSDKaggle2019.audio_train_curated/8d27b623.wav",
+      "audio_duration": 7.07,
+      "position": {
+        "x": 0.2,
+        "y": 0,
+        "z": -0.78
+      },
+      "start_time": 1.48,
+      "end_time": 7.65,
+      "gain": 0.95,
+      "domain": "audio"
+    },
+    "old_position": {
+      "x": 0.74,
+      "y": 0.0,
+      "z": 0.33
+    },
+    "start_position": {
+      "x": 0.74,
+      "y": 0.0,
+      "z": 0.33
+    },
+    "end_position": {
+      "x": 0.2,
+      "y": 0,
+      "z": -0.78
+    },
+    "old_azimuth_deg": 114.0,
+    "new_azimuth_deg": 14.5,
+    "rotation_deg": -99.5,
+    "keep_distance": 0.81
+  },
+  "original_text": "Screaming in behind on the right, nearby; Traffic noise and roadway noise in ahead on the right, a moderate distance away",
+  "target_text": "Screaming in directly in front, nearby; Traffic noise and roadway noise in ahead on the right, a moderate distance away",
+  "renderer": "pyroomacoustics",
+  "outputs": [
+    "foa"
+  ],
+  "motion_rendering": "moving events are split into time segments and rendered at circularly interpolated positions",
+  "motion_step_seconds": 0.05,
+  "coordinate_mapping": {
+    "metadata": "+X right, +Y up, -Z front, +Z back",
+    "pyroom": "x right, y back, z up",
+    "metadata_room_dims": "x=length, y=height, z=width",
+    "pyroom_room_dim": "[length, width, height]",
+    "room_position": [
+      "listener_origin.x + metadata.x",
+      "listener_origin.y + metadata.z",
+      "listener_origin.z + metadata.y"
+    ]
+  },
+  "room_dim": [
+    21.0,
+    21.0,
+    10.0
+  ],
+  "listener_origin_pyroom": [
+    10.5,
+    10.5,
+    5.0
+  ],
+  "absorption": 0.8,
+  "max_order": 2,
+  "sound_speed": 343.0,
+  "ir_seconds": 0.35,
+  "ir_trim_ms": 220.0,
+  "late_reverb_start_ms": 20.0,
+  "late_reverb_gain_db": -35.0,
+  "foa_format": "ambiX-like ACN/SN3D order W,Y,Z,X",
+  "foa_method": "pyroom center RIR convolution with analytic direction encoding",
+  "foa_pair_peak_before_save": 0.728794276714325,
+  "foa_save_scale": 1.2229115494043608,
+  "origin_rendered_events": [
+    {
+      "event_id": 0,
+      "class": "Screaming",
+      "audio_path": "FSDKaggle2019.audio_train_curated/8d27b623.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/8d27b623.wav",
+      "start_time": 1.48,
+      "end_time": 7.65,
+      "gain": 0.95,
+      "is_motion_event": false,
+      "relative_source_position_replica": [
+        0.7400000095367432,
+        0.0,
+        0.33000001311302185
+      ],
+      "distance_from_listener": 0.8102468848228455,
+      "azimuth_deg_replica_listener": 114.0342887316595,
+      "foa_written_samples": 274302,
+      "foa_peak_before_mix": 0.6857911348342896,
+      "source_position_pyroom": [
+        11.239999771118164,
+        10.829999923706055,
+        5.0
+      ]
+    },
+    {
+      "event_id": 1,
+      "class": "Traffic_noise_and_roadway_noise",
+      "audio_path": "FSDKaggle2019.audio_train_curated/14a60900.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/14a60900.wav",
+      "start_time": 3.48,
+      "end_time": 7.65,
+      "gain": 1.23,
+      "is_motion_event": false,
+      "relative_source_position_replica": [
+        2.8499999046325684,
+        0.0,
+        -2.390000104904175
+      ],
+      "distance_from_listener": 3.719489336013794,
+      "azimuth_deg_replica_listener": 50.01691885437573,
+      "foa_written_samples": 186102,
+      "foa_peak_before_mix": 0.037224434316158295,
+      "source_position_pyroom": [
+        13.350000381469727,
+        8.109999656677246,
+        5.0
+      ]
+    }
+  ],
+  "target_rendered_events": [
+    {
+      "event_id": 0,
+      "class": "Screaming",
+      "audio_path": "FSDKaggle2019.audio_train_curated/8d27b623.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/8d27b623.wav",
+      "start_time": 1.48,
+      "end_time": 7.65,
+      "gain": 0.95,
+      "is_motion_event": true,
+      "relative_source_position_replica": [
+        0.7400000095367432,
+        0.0,
+        0.33000001311302185
+      ],
+      "distance_from_listener": 0.8102468848228455,
+      "azimuth_deg_replica_listener": 114.0342887316595,
+      "foa_written_samples": 274302,
+      "foa_peak_before_mix": 0.7217362523078918,
+      "relative_source_position_end_replica": [
+        0.20000000298023224,
+        0.0,
+        -0.7799999713897705
+      ],
+      "distance_end_from_listener": 0.8052328824996948,
+      "azimuth_end_deg_replica_listener": 14.381395302129754,
+      "motion_step_seconds": 0.05,
+      "motion_segments": [
+        {
+          "segment_start_sample": 0,
+          "segment_end_sample": 2205,
+          "fraction": 0.004051863857374392,
+          "relative_source_position_replica": [
+            0.7422885894775391,
+            0.0,
+            0.32476872205734253
+          ],
+          "source_position_pyroom": [
+            11.242288589477539,
+            10.824769020080566,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 2205,
+          "segment_end_sample": 4410,
+          "fraction": 0.012155591572123177,
+          "relative_source_position_replica": [
+            0.7467547655105591,
+            0.0,
+            0.3142588138580322
+          ],
+          "source_position_pyroom": [
+            11.24675464630127,
+            10.814258575439453,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 4410,
+          "segment_end_sample": 6615,
+          "fraction": 0.02025931928687196,
+          "relative_source_position_replica": [
+            0.751072108745575,
+            0.0,
+            0.30368751287460327
+          ],
+          "source_position_pyroom": [
+            11.25107192993164,
+            10.80368709564209,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 6615,
+          "segment_end_sample": 8820,
+          "fraction": 0.028363047001620744,
+          "relative_source_position_replica": [
+            0.7552398443222046,
+            0.0,
+            0.2930569648742676
+          ],
+          "source_position_pyroom": [
+            11.255239486694336,
+            10.79305648803711,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 8820,
+          "segment_end_sample": 11025,
+          "fraction": 0.03646677471636953,
+          "relative_source_position_replica": [
+            0.7592571377754211,
+            0.0,
+            0.2823692560195923
+          ],
+          "source_position_pyroom": [
+            11.259257316589355,
+            10.782369613647461,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 11025,
+          "segment_end_sample": 13230,
+          "fraction": 0.04457050243111831,
+          "relative_source_position_replica": [
+            0.7631231546401978,
+            0.0,
+            0.2716265320777893
+          ],
+          "source_position_pyroom": [
+            11.263123512268066,
+            10.771626472473145,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 13230,
+          "segment_end_sample": 15435,
+          "fraction": 0.0526742301458671,
+          "relative_source_position_replica": [
+            0.7668372392654419,
+            0.0,
+            0.26083090901374817
+          ],
+          "source_position_pyroom": [
+            11.266837120056152,
+            10.760830879211426,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 15435,
+          "segment_end_sample": 17640,
+          "fraction": 0.060777957860615885,
+          "relative_source_position_replica": [
+            0.7703986167907715,
+            0.0,
+            0.24998457729816437
+          ],
+          "source_position_pyroom": [
+            11.27039909362793,
+            10.749984741210938,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 17640,
+          "segment_end_sample": 19845,
+          "fraction": 0.06888168557536467,
+          "relative_source_position_replica": [
+            0.7738065719604492,
+            0.0,
+            0.23908966779708862
+          ],
+          "source_position_pyroom": [
+            11.27380657196045,
+            10.739089965820312,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 19845,
+          "segment_end_sample": 22050,
+          "fraction": 0.07698541329011345,
+          "relative_source_position_replica": [
+            0.7770604491233826,
+            0.0,
+            0.22814835608005524
+          ],
+          "source_position_pyroom": [
+            11.277060508728027,
+            10.728148460388184,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 22050,
+          "segment_end_sample": 24255,
+          "fraction": 0.08508914100486224,
+          "relative_source_position_replica": [
+            0.7801597118377686,
+            0.0,
+            0.2171628177165985
+          ],
+          "source_position_pyroom": [
+            11.280159950256348,
+            10.7171630859375,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 24255,
+          "segment_end_sample": 26460,
+          "fraction": 0.09319286871961102,
+          "relative_source_position_replica": [
+            0.7831036448478699,
+            0.0,
+            0.20613524317741394
+          ],
+          "source_position_pyroom": [
+            11.283103942871094,
+            10.706134796142578,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 26460,
+          "segment_end_sample": 28665,
+          "fraction": 0.1012965964343598,
+          "relative_source_position_replica": [
+            0.7858917117118835,
+            0.0,
+            0.19506783783435822
+          ],
+          "source_position_pyroom": [
+            11.28589153289795,
+            10.695067405700684,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 28665,
+          "segment_end_sample": 30870,
+          "fraction": 0.1094003241491086,
+          "relative_source_position_replica": [
+            0.7885233759880066,
+            0.0,
+            0.18396277725696564
+          ],
+          "source_position_pyroom": [
+            11.28852367401123,
+            10.68396282196045,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 30870,
+          "segment_end_sample": 33075,
+          "fraction": 0.11750405186385737,
+          "relative_source_position_replica": [
+            0.7909981608390808,
+            0.0,
+            0.17282229661941528
+          ],
+          "source_position_pyroom": [
+            11.290998458862305,
+            10.672821998596191,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 33075,
+          "segment_end_sample": 35280,
+          "fraction": 0.12560777957860617,
+          "relative_source_position_replica": [
+            0.7933155298233032,
+            0.0,
+            0.16164860129356384
+          ],
+          "source_position_pyroom": [
+            11.293315887451172,
+            10.661648750305176,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 35280,
+          "segment_end_sample": 37485,
+          "fraction": 0.13371150729335493,
+          "relative_source_position_replica": [
+            0.7954751253128052,
+            0.0,
+            0.1504439115524292
+          ],
+          "source_position_pyroom": [
+            11.295475006103516,
+            10.650444030761719,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 37485,
+          "segment_end_sample": 39690,
+          "fraction": 0.14181523500810372,
+          "relative_source_position_replica": [
+            0.7974764704704285,
+            0.0,
+            0.13921046257019043
+          ],
+          "source_position_pyroom": [
+            11.297476768493652,
+            10.63921070098877,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 39690,
+          "segment_end_sample": 41895,
+          "fraction": 0.14991896272285252,
+          "relative_source_position_replica": [
+            0.7993191480636597,
+            0.0,
+            0.1279504895210266
+          ],
+          "source_position_pyroom": [
+            11.29931926727295,
+            10.627950668334961,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 41895,
+          "segment_end_sample": 44100,
+          "fraction": 0.1580226904376013,
+          "relative_source_position_replica": [
+            0.8010029196739197,
+            0.0,
+            0.11666623502969742
+          ],
+          "source_position_pyroom": [
+            11.301002502441406,
+            10.616665840148926,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 44100,
+          "segment_end_sample": 46305,
+          "fraction": 0.16612641815235007,
+          "relative_source_position_replica": [
+            0.8025273680686951,
+            0.0,
+            0.10535993427038193
+          ],
+          "source_position_pyroom": [
+            11.30252742767334,
+            10.60536003112793,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 46305,
+          "segment_end_sample": 48510,
+          "fraction": 0.17423014586709887,
+          "relative_source_position_replica": [
+            0.8038922548294067,
+            0.0,
+            0.09403383731842041
+          ],
+          "source_position_pyroom": [
+            11.303892135620117,
+            10.594034194946289,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 48510,
+          "segment_end_sample": 50715,
+          "fraction": 0.18233387358184766,
+          "relative_source_position_replica": [
+            0.8050973415374756,
+            0.0,
+            0.08269019424915314
+          ],
+          "source_position_pyroom": [
+            11.305097579956055,
+            10.582690238952637,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 50715,
+          "segment_end_sample": 52920,
+          "fraction": 0.19043760129659643,
+          "relative_source_position_replica": [
+            0.8061423301696777,
+            0.0,
+            0.07133127003908157
+          ],
+          "source_position_pyroom": [
+            11.306142807006836,
+            10.571331024169922,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 52920,
+          "segment_end_sample": 55125,
+          "fraction": 0.19854132901134522,
+          "relative_source_position_replica": [
+            0.8070271015167236,
+            0.0,
+            0.05995931103825569
+          ],
+          "source_position_pyroom": [
+            11.307026863098145,
+            10.559959411621094,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 55125,
+          "segment_end_sample": 57330,
+          "fraction": 0.206645056726094,
+          "relative_source_position_replica": [
+            0.8077514171600342,
+            0.0,
+            0.048576585948467255
+          ],
+          "source_position_pyroom": [
+            11.307751655578613,
+            10.548576354980469,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 57330,
+          "segment_end_sample": 59535,
+          "fraction": 0.21474878444084278,
+          "relative_source_position_replica": [
+            0.8083152770996094,
+            0.0,
+            0.03718535602092743
+          ],
+          "source_position_pyroom": [
+            11.30831527709961,
+            10.537185668945312,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 59535,
+          "segment_end_sample": 61740,
+          "fraction": 0.22285251215559157,
+          "relative_source_position_replica": [
+            0.8087184429168701,
+            0.0,
+            0.025787878781557083
+          ],
+          "source_position_pyroom": [
+            11.30871868133545,
+            10.525788307189941,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 61740,
+          "segment_end_sample": 63945,
+          "fraction": 0.23095623987034036,
+          "relative_source_position_replica": [
+            0.8089609742164612,
+            0.0,
+            0.014386426657438278
+          ],
+          "source_position_pyroom": [
+            11.308960914611816,
+            10.514386177062988,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 63945,
+          "segment_end_sample": 66150,
+          "fraction": 0.23905996758508913,
+          "relative_source_position_replica": [
+            0.809042751789093,
+            0.0,
+            0.002983260666951537
+          ],
+          "source_position_pyroom": [
+            11.309042930603027,
+            10.502983093261719,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 66150,
+          "segment_end_sample": 68355,
+          "fraction": 0.24716369529983792,
+          "relative_source_position_replica": [
+            0.8089637756347656,
+            0.0,
+            -0.00841935258358717
+          ],
+          "source_position_pyroom": [
+            11.308963775634766,
+            10.491580963134766,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 68355,
+          "segment_end_sample": 70560,
+          "fraction": 0.2552674230145867,
+          "relative_source_position_replica": [
+            0.8087241649627686,
+            0.0,
+            -0.019819147884845734
+          ],
+          "source_position_pyroom": [
+            11.308724403381348,
+            10.480180740356445,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 70560,
+          "segment_end_sample": 72765,
+          "fraction": 0.2633711507293355,
+          "relative_source_position_replica": [
+            0.8083239197731018,
+            0.0,
+            -0.03121386095881462
+          ],
+          "source_position_pyroom": [
+            11.308323860168457,
+            10.468786239624023,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 72765,
+          "segment_end_sample": 74970,
+          "fraction": 0.2714748784440843,
+          "relative_source_position_replica": [
+            0.8077630996704102,
+            0.0,
+            -0.04260122776031494
+          ],
+          "source_position_pyroom": [
+            11.30776309967041,
+            10.457398414611816,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 74970,
+          "segment_end_sample": 77175,
+          "fraction": 0.27957860615883307,
+          "relative_source_position_replica": [
+            0.8070418834686279,
+            0.0,
+            -0.05397899076342583
+          ],
+          "source_position_pyroom": [
+            11.307042121887207,
+            10.44602108001709,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 77175,
+          "segment_end_sample": 79380,
+          "fraction": 0.28768233387358183,
+          "relative_source_position_replica": [
+            0.8061604499816895,
+            0.0,
+            -0.06534488499164581
+          ],
+          "source_position_pyroom": [
+            11.306159973144531,
+            10.43465518951416,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 79380,
+          "segment_end_sample": 81585,
+          "fraction": 0.29578606158833065,
+          "relative_source_position_replica": [
+            0.805118978023529,
+            0.0,
+            -0.07669665664434433
+          ],
+          "source_position_pyroom": [
+            11.305118560791016,
+            10.423303604125977,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 81585,
+          "segment_end_sample": 83790,
+          "fraction": 0.3038897893030794,
+          "relative_source_position_replica": [
+            0.803917646408081,
+            0.0,
+            -0.08803205192089081
+          ],
+          "source_position_pyroom": [
+            11.30391788482666,
+            10.411968231201172,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 83790,
+          "segment_end_sample": 85995,
+          "fraction": 0.3119935170178282,
+          "relative_source_position_replica": [
+            0.8025566935539246,
+            0.0,
+            -0.09934882074594498
+          ],
+          "source_position_pyroom": [
+            11.302556991577148,
+            10.400650978088379,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 85995,
+          "segment_end_sample": 88200,
+          "fraction": 0.320097244732577,
+          "relative_source_position_replica": [
+            0.801036536693573,
+            0.0,
+            -0.11064472049474716
+          ],
+          "source_position_pyroom": [
+            11.301036834716797,
+            10.389355659484863,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 88200,
+          "segment_end_sample": 90405,
+          "fraction": 0.32820097244732577,
+          "relative_source_position_replica": [
+            0.7993573546409607,
+            0.0,
+            -0.12191750109195709
+          ],
+          "source_position_pyroom": [
+            11.299357414245605,
+            10.378082275390625,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 90405,
+          "segment_end_sample": 92610,
+          "fraction": 0.33630470016207453,
+          "relative_source_position_replica": [
+            0.7975195646286011,
+            0.0,
+            -0.1331649273633957
+          ],
+          "source_position_pyroom": [
+            11.29751968383789,
+            10.36683464050293,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 92610,
+          "segment_end_sample": 94815,
+          "fraction": 0.34440842787682335,
+          "relative_source_position_replica": [
+            0.7955235242843628,
+            0.0,
+            -0.14438478648662567
+          ],
+          "source_position_pyroom": [
+            11.295523643493652,
+            10.355615615844727,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 94815,
+          "segment_end_sample": 97020,
+          "fraction": 0.3525121555915721,
+          "relative_source_position_replica": [
+            0.7933696508407593,
+            0.0,
+            -0.15557481348514557
+          ],
+          "source_position_pyroom": [
+            11.29336929321289,
+            10.344425201416016,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 97020,
+          "segment_end_sample": 99225,
+          "fraction": 0.3606158833063209,
+          "relative_source_position_replica": [
+            0.791058361530304,
+            0.0,
+            -0.16673283278942108
+          ],
+          "source_position_pyroom": [
+            11.291058540344238,
+            10.333267211914062,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 99225,
+          "segment_end_sample": 101430,
+          "fraction": 0.3687196110210697,
+          "relative_source_position_replica": [
+            0.7885902523994446,
+            0.0,
+            -0.17785659432411194
+          ],
+          "source_position_pyroom": [
+            11.288590431213379,
+            10.3221435546875,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 101430,
+          "segment_end_sample": 103635,
+          "fraction": 0.37682333873581847,
+          "relative_source_position_replica": [
+            0.7859656810760498,
+            0.0,
+            -0.18894390761852264
+          ],
+          "source_position_pyroom": [
+            11.285965919494629,
+            10.311056137084961,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 103635,
+          "segment_end_sample": 105840,
+          "fraction": 0.38492706645056723,
+          "relative_source_position_replica": [
+            0.7831852436065674,
+            0.0,
+            -0.1999925822019577
+          ],
+          "source_position_pyroom": [
+            11.283185005187988,
+            10.300007820129395,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 105840,
+          "segment_end_sample": 108045,
+          "fraction": 0.39303079416531606,
+          "relative_source_position_replica": [
+            0.7802494764328003,
+            0.0,
+            -0.21100041270256042
+          ],
+          "source_position_pyroom": [
+            11.28024959564209,
+            10.288999557495117,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 108045,
+          "segment_end_sample": 110250,
+          "fraction": 0.4011345218800648,
+          "relative_source_position_replica": [
+            0.7771590352058411,
+            0.0,
+            -0.22196520864963531
+          ],
+          "source_position_pyroom": [
+            11.277158737182617,
+            10.278035163879395,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 110250,
+          "segment_end_sample": 112455,
+          "fraction": 0.40923824959481364,
+          "relative_source_position_replica": [
+            0.7739145755767822,
+            0.0,
+            -0.23288482427597046
+          ],
+          "source_position_pyroom": [
+            11.273914337158203,
+            10.267115592956543,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 112455,
+          "segment_end_sample": 114660,
+          "fraction": 0.4173419773095624,
+          "relative_source_position_replica": [
+            0.7705166339874268,
+            0.0,
+            -0.24375708401203156
+          ],
+          "source_position_pyroom": [
+            11.270516395568848,
+            10.256242752075195,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 114660,
+          "segment_end_sample": 116865,
+          "fraction": 0.42544570502431117,
+          "relative_source_position_replica": [
+            0.7669659852981567,
+            0.0,
+            -0.2545798122882843
+          ],
+          "source_position_pyroom": [
+            11.266965866088867,
+            10.245420455932617,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 116865,
+          "segment_end_sample": 119070,
+          "fraction": 0.43354943273906,
+          "relative_source_position_replica": [
+            0.7632633447647095,
+            0.0,
+            -0.265350878238678
+          ],
+          "source_position_pyroom": [
+            11.263263702392578,
+            10.234648704528809,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 119070,
+          "segment_end_sample": 121275,
+          "fraction": 0.44165316045380876,
+          "relative_source_position_replica": [
+            0.759409487247467,
+            0.0,
+            -0.27606818079948425
+          ],
+          "source_position_pyroom": [
+            11.25940990447998,
+            10.223932266235352,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 121275,
+          "segment_end_sample": 123480,
+          "fraction": 0.4497568881685575,
+          "relative_source_position_replica": [
+            0.7554051280021667,
+            0.0,
+            -0.2867295444011688
+          ],
+          "source_position_pyroom": [
+            11.25540542602539,
+            10.21327018737793,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 123480,
+          "segment_end_sample": 125685,
+          "fraction": 0.45786061588330634,
+          "relative_source_position_replica": [
+            0.7512511014938354,
+            0.0,
+            -0.29733285307884216
+          ],
+          "source_position_pyroom": [
+            11.251251220703125,
+            10.202667236328125,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 125685,
+          "segment_end_sample": 127890,
+          "fraction": 0.4659643435980551,
+          "relative_source_position_replica": [
+            0.7469483017921448,
+            0.0,
+            -0.3078760802745819
+          ],
+          "source_position_pyroom": [
+            11.2469482421875,
+            10.192124366760254,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 127890,
+          "segment_end_sample": 130095,
+          "fraction": 0.4740680713128039,
+          "relative_source_position_replica": [
+            0.7424975037574768,
+            0.0,
+            -0.31835705041885376
+          ],
+          "source_position_pyroom": [
+            11.242497444152832,
+            10.181642532348633,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 130095,
+          "segment_end_sample": 132300,
+          "fraction": 0.4821717990275527,
+          "relative_source_position_replica": [
+            0.7378997206687927,
+            0.0,
+            -0.32877373695373535
+          ],
+          "source_position_pyroom": [
+            11.237899780273438,
+            10.171226501464844,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 132300,
+          "segment_end_sample": 134505,
+          "fraction": 0.49027552674230146,
+          "relative_source_position_replica": [
+            0.7331557273864746,
+            0.0,
+            -0.33912405371665955
+          ],
+          "source_position_pyroom": [
+            11.233156204223633,
+            10.160876274108887,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 134505,
+          "segment_end_sample": 136710,
+          "fraction": 0.4983792544570502,
+          "relative_source_position_replica": [
+            0.7282666563987732,
+            0.0,
+            -0.349405974149704
+          ],
+          "source_position_pyroom": [
+            11.228266716003418,
+            10.150593757629395,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 136710,
+          "segment_end_sample": 138915,
+          "fraction": 0.506482982171799,
+          "relative_source_position_replica": [
+            0.7232333421707153,
+            0.0,
+            -0.3596174418926239
+          ],
+          "source_position_pyroom": [
+            11.223233222961426,
+            10.140382766723633,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 138915,
+          "segment_end_sample": 141120,
+          "fraction": 0.5145867098865479,
+          "relative_source_position_replica": [
+            0.7180569171905518,
+            0.0,
+            -0.36975646018981934
+          ],
+          "source_position_pyroom": [
+            11.218056678771973,
+            10.130243301391602,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 141120,
+          "segment_end_sample": 143325,
+          "fraction": 0.5226904376012966,
+          "relative_source_position_replica": [
+            0.7127383351325989,
+            0.0,
+            -0.3798210024833679
+          ],
+          "source_position_pyroom": [
+            11.212738037109375,
+            10.120179176330566,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 143325,
+          "segment_end_sample": 145530,
+          "fraction": 0.5307941653160454,
+          "relative_source_position_replica": [
+            0.7072787284851074,
+            0.0,
+            -0.3898090720176697
+          ],
+          "source_position_pyroom": [
+            11.207279205322266,
+            10.110191345214844,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 145530,
+          "segment_end_sample": 147735,
+          "fraction": 0.5388978930307942,
+          "relative_source_position_replica": [
+            0.7016791105270386,
+            0.0,
+            -0.399718701839447
+          ],
+          "source_position_pyroom": [
+            11.201679229736328,
+            10.100281715393066,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 147735,
+          "segment_end_sample": 149940,
+          "fraction": 0.5470016207455429,
+          "relative_source_position_replica": [
+            0.6959407329559326,
+            0.0,
+            -0.40954795479774475
+          ],
+          "source_position_pyroom": [
+            11.195940971374512,
+            10.090452194213867,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 149940,
+          "segment_end_sample": 152145,
+          "fraction": 0.5551053484602917,
+          "relative_source_position_replica": [
+            0.6900646686553955,
+            0.0,
+            -0.4192948341369629
+          ],
+          "source_position_pyroom": [
+            11.190064430236816,
+            10.080705642700195,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 152145,
+          "segment_end_sample": 154350,
+          "fraction": 0.5632090761750406,
+          "relative_source_position_replica": [
+            0.6840521097183228,
+            0.0,
+            -0.428957462310791
+          ],
+          "source_position_pyroom": [
+            11.184052467346191,
+            10.071043014526367,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 154350,
+          "segment_end_sample": 156555,
+          "fraction": 0.5713128038897893,
+          "relative_source_position_replica": [
+            0.6779043078422546,
+            0.0,
+            -0.43853387236595154
+          ],
+          "source_position_pyroom": [
+            11.17790412902832,
+            10.061466217041016,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 156555,
+          "segment_end_sample": 158760,
+          "fraction": 0.5794165316045381,
+          "relative_source_position_replica": [
+            0.6716223955154419,
+            0.0,
+            -0.4480222463607788
+          ],
+          "source_position_pyroom": [
+            11.171622276306152,
+            10.05197811126709,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 158760,
+          "segment_end_sample": 160965,
+          "fraction": 0.5875202593192869,
+          "relative_source_position_replica": [
+            0.6652077436447144,
+            0.0,
+            -0.4574206471443176
+          ],
+          "source_position_pyroom": [
+            11.165207862854004,
+            10.042579650878906,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 160965,
+          "segment_end_sample": 163170,
+          "fraction": 0.5956239870340356,
+          "relative_source_position_replica": [
+            0.6586616039276123,
+            0.0,
+            -0.46672722697257996
+          ],
+          "source_position_pyroom": [
+            11.158661842346191,
+            10.033272743225098,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 163170,
+          "segment_end_sample": 165375,
+          "fraction": 0.6037277147487844,
+          "relative_source_position_replica": [
+            0.651985228061676,
+            0.0,
+            -0.47594016790390015
+          ],
+          "source_position_pyroom": [
+            11.151985168457031,
+            10.024060249328613,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 165375,
+          "segment_end_sample": 167580,
+          "fraction": 0.6118314424635333,
+          "relative_source_position_replica": [
+            0.6451800465583801,
+            0.0,
+            -0.48505762219429016
+          ],
+          "source_position_pyroom": [
+            11.145179748535156,
+            10.014942169189453,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 167580,
+          "segment_end_sample": 169785,
+          "fraction": 0.619935170178282,
+          "relative_source_position_replica": [
+            0.6382473707199097,
+            0.0,
+            -0.49407780170440674
+          ],
+          "source_position_pyroom": [
+            11.1382474899292,
+            10.005922317504883,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 169785,
+          "segment_end_sample": 171990,
+          "fraction": 0.6280388978930308,
+          "relative_source_position_replica": [
+            0.6311886310577393,
+            0.0,
+            -0.502998948097229
+          ],
+          "source_position_pyroom": [
+            11.13118839263916,
+            9.997000694274902,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 171990,
+          "segment_end_sample": 174195,
+          "fraction": 0.6361426256077796,
+          "relative_source_position_replica": [
+            0.6240051984786987,
+            0.0,
+            -0.5118192434310913
+          ],
+          "source_position_pyroom": [
+            11.124005317687988,
+            9.988181114196777,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 174195,
+          "segment_end_sample": 176400,
+          "fraction": 0.6442463533225283,
+          "relative_source_position_replica": [
+            0.6166985034942627,
+            0.0,
+            -0.5205370187759399
+          ],
+          "source_position_pyroom": [
+            11.116698265075684,
+            9.979462623596191,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 176400,
+          "segment_end_sample": 178605,
+          "fraction": 0.6523500810372771,
+          "relative_source_position_replica": [
+            0.6092700362205505,
+            0.0,
+            -0.5291504859924316
+          ],
+          "source_position_pyroom": [
+            11.109270095825195,
+            9.970849990844727,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 178605,
+          "segment_end_sample": 180810,
+          "fraction": 0.660453808752026,
+          "relative_source_position_replica": [
+            0.6017213463783264,
+            0.0,
+            -0.5376579761505127
+          ],
+          "source_position_pyroom": [
+            11.10172176361084,
+            9.962342262268066,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 180810,
+          "segment_end_sample": 183015,
+          "fraction": 0.6685575364667747,
+          "relative_source_position_replica": [
+            0.5940538644790649,
+            0.0,
+            -0.5460578203201294
+          ],
+          "source_position_pyroom": [
+            11.094054222106934,
+            9.95394229888916,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 183015,
+          "segment_end_sample": 185220,
+          "fraction": 0.6766612641815235,
+          "relative_source_position_replica": [
+            0.5862691402435303,
+            0.0,
+            -0.5543482899665833
+          ],
+          "source_position_pyroom": [
+            11.08626937866211,
+            9.94565200805664,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 185220,
+          "segment_end_sample": 187425,
+          "fraction": 0.6847649918962723,
+          "relative_source_position_replica": [
+            0.5783687233924866,
+            0.0,
+            -0.5625278353691101
+          ],
+          "source_position_pyroom": [
+            11.078369140625,
+            9.937472343444824,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 187425,
+          "segment_end_sample": 189630,
+          "fraction": 0.692868719611021,
+          "relative_source_position_replica": [
+            0.5703542232513428,
+            0.0,
+            -0.570594847202301
+          ],
+          "source_position_pyroom": [
+            11.070354461669922,
+            9.929405212402344,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 189630,
+          "segment_end_sample": 191835,
+          "fraction": 0.7009724473257699,
+          "relative_source_position_replica": [
+            0.562227189540863,
+            0.0,
+            -0.5785476565361023
+          ],
+          "source_position_pyroom": [
+            11.062227249145508,
+            9.921452522277832,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 191835,
+          "segment_end_sample": 194040,
+          "fraction": 0.7090761750405187,
+          "relative_source_position_replica": [
+            0.5539893507957458,
+            0.0,
+            -0.5863847732543945
+          ],
+          "source_position_pyroom": [
+            11.05398941040039,
+            9.913615226745605,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 194040,
+          "segment_end_sample": 196245,
+          "fraction": 0.7171799027552674,
+          "relative_source_position_replica": [
+            0.5456422567367554,
+            0.0,
+            -0.5941045880317688
+          ],
+          "source_position_pyroom": [
+            11.045641899108887,
+            9.905895233154297,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 196245,
+          "segment_end_sample": 198450,
+          "fraction": 0.7252836304700162,
+          "relative_source_position_replica": [
+            0.5371876358985901,
+            0.0,
+            -0.6017056107521057
+          ],
+          "source_position_pyroom": [
+            11.037187576293945,
+            9.898294448852539,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 198450,
+          "segment_end_sample": 200655,
+          "fraction": 0.733387358184765,
+          "relative_source_position_replica": [
+            0.5286271572113037,
+            0.0,
+            -0.6091863512992859
+          ],
+          "source_position_pyroom": [
+            11.028627395629883,
+            9.890813827514648,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 200655,
+          "segment_end_sample": 202860,
+          "fraction": 0.7414910858995137,
+          "relative_source_position_replica": [
+            0.51996248960495,
+            0.0,
+            -0.6165452599525452
+          ],
+          "source_position_pyroom": [
+            11.019962310791016,
+            9.883454322814941,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 202860,
+          "segment_end_sample": 205065,
+          "fraction": 0.7495948136142626,
+          "relative_source_position_replica": [
+            0.5111954212188721,
+            0.0,
+            -0.6237810254096985
+          ],
+          "source_position_pyroom": [
+            11.011195182800293,
+            9.876218795776367,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 205065,
+          "segment_end_sample": 207270,
+          "fraction": 0.7576985413290114,
+          "relative_source_position_replica": [
+            0.5023276805877686,
+            0.0,
+            -0.6308920979499817
+          ],
+          "source_position_pyroom": [
+            11.002327919006348,
+            9.869108200073242,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 207270,
+          "segment_end_sample": 209475,
+          "fraction": 0.7658022690437601,
+          "relative_source_position_replica": [
+            0.49336108565330505,
+            0.0,
+            -0.6378771662712097
+          ],
+          "source_position_pyroom": [
+            10.993361473083496,
+            9.862122535705566,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 209475,
+          "segment_end_sample": 211680,
+          "fraction": 0.7739059967585089,
+          "relative_source_position_replica": [
+            0.48429736495018005,
+            0.0,
+            -0.644734799861908
+          ],
+          "source_position_pyroom": [
+            10.984297752380371,
+            9.855265617370605,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 211680,
+          "segment_end_sample": 213885,
+          "fraction": 0.7820097244732577,
+          "relative_source_position_replica": [
+            0.4751383662223816,
+            0.0,
+            -0.6514636874198914
+          ],
+          "source_position_pyroom": [
+            10.975138664245605,
+            9.848536491394043,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 213885,
+          "segment_end_sample": 216090,
+          "fraction": 0.7901134521880064,
+          "relative_source_position_replica": [
+            0.46588587760925293,
+            0.0,
+            -0.6580624580383301
+          ],
+          "source_position_pyroom": [
+            10.965886116027832,
+            9.841938018798828,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 216090,
+          "segment_end_sample": 218295,
+          "fraction": 0.7982171799027553,
+          "relative_source_position_replica": [
+            0.4565417766571045,
+            0.0,
+            -0.6645298600196838
+          ],
+          "source_position_pyroom": [
+            10.956542015075684,
+            9.835470199584961,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 218295,
+          "segment_end_sample": 220500,
+          "fraction": 0.8063209076175041,
+          "relative_source_position_replica": [
+            0.4471079409122467,
+            0.0,
+            -0.6708645820617676
+          ],
+          "source_position_pyroom": [
+            10.947108268737793,
+            9.82913589477539,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 220500,
+          "segment_end_sample": 222705,
+          "fraction": 0.8144246353322528,
+          "relative_source_position_replica": [
+            0.43758624792099,
+            0.0,
+            -0.6770654320716858
+          ],
+          "source_position_pyroom": [
+            10.937585830688477,
+            9.8229341506958,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 222705,
+          "segment_end_sample": 224910,
+          "fraction": 0.8225283630470016,
+          "relative_source_position_replica": [
+            0.4279785752296448,
+            0.0,
+            -0.6831311583518982
+          ],
+          "source_position_pyroom": [
+            10.927978515625,
+            9.816868782043457,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 224910,
+          "segment_end_sample": 227115,
+          "fraction": 0.8306320907617504,
+          "relative_source_position_replica": [
+            0.41828685998916626,
+            0.0,
+            -0.6890605092048645
+          ],
+          "source_position_pyroom": [
+            10.91828727722168,
+            9.81093978881836,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 227115,
+          "segment_end_sample": 229320,
+          "fraction": 0.8387358184764991,
+          "relative_source_position_replica": [
+            0.40851300954818726,
+            0.0,
+            -0.6948524713516235
+          ],
+          "source_position_pyroom": [
+            10.908513069152832,
+            9.805147171020508,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 229320,
+          "segment_end_sample": 231525,
+          "fraction": 0.846839546191248,
+          "relative_source_position_replica": [
+            0.39865902066230774,
+            0.0,
+            -0.7005057334899902
+          ],
+          "source_position_pyroom": [
+            10.898658752441406,
+            9.799493789672852,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 231525,
+          "segment_end_sample": 233730,
+          "fraction": 0.8549432739059968,
+          "relative_source_position_replica": [
+            0.3887268006801605,
+            0.0,
+            -0.7060193419456482
+          ],
+          "source_position_pyroom": [
+            10.888727188110352,
+            9.793980598449707,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 233730,
+          "segment_end_sample": 235935,
+          "fraction": 0.8630470016207455,
+          "relative_source_position_replica": [
+            0.37871837615966797,
+            0.0,
+            -0.7113921046257019
+          ],
+          "source_position_pyroom": [
+            10.878718376159668,
+            9.788607597351074,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 235935,
+          "segment_end_sample": 238140,
+          "fraction": 0.8711507293354943,
+          "relative_source_position_replica": [
+            0.36863574385643005,
+            0.0,
+            -0.7166230082511902
+          ],
+          "source_position_pyroom": [
+            10.868636131286621,
+            9.783376693725586,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 238140,
+          "segment_end_sample": 240345,
+          "fraction": 0.8792544570502431,
+          "relative_source_position_replica": [
+            0.35848087072372437,
+            0.0,
+            -0.7217110395431519
+          ],
+          "source_position_pyroom": [
+            10.858480453491211,
+            9.778288841247559,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 240345,
+          "segment_end_sample": 242550,
+          "fraction": 0.8873581847649918,
+          "relative_source_position_replica": [
+            0.34825584292411804,
+            0.0,
+            -0.7266551852226257
+          ],
+          "source_position_pyroom": [
+            10.84825611114502,
+            9.773344993591309,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 242550,
+          "segment_end_sample": 244755,
+          "fraction": 0.8954619124797407,
+          "relative_source_position_replica": [
+            0.33796265721321106,
+            0.0,
+            -0.7314544320106506
+          ],
+          "source_position_pyroom": [
+            10.837963104248047,
+            9.768545150756836,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 244755,
+          "segment_end_sample": 246960,
+          "fraction": 0.9035656401944895,
+          "relative_source_position_replica": [
+            0.32760336995124817,
+            0.0,
+            -0.7361079454421997
+          ],
+          "source_position_pyroom": [
+            10.827603340148926,
+            9.76389217376709,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 246960,
+          "segment_end_sample": 249165,
+          "fraction": 0.9116693679092382,
+          "relative_source_position_replica": [
+            0.3171800374984741,
+            0.0,
+            -0.7406147718429565
+          ],
+          "source_position_pyroom": [
+            10.817179679870605,
+            9.759385108947754,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 249165,
+          "segment_end_sample": 251370,
+          "fraction": 0.919773095623987,
+          "relative_source_position_replica": [
+            0.30669474601745605,
+            0.0,
+            -0.7449740171432495
+          ],
+          "source_position_pyroom": [
+            10.806694984436035,
+            9.755025863647461,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 251370,
+          "segment_end_sample": 253575,
+          "fraction": 0.9278768233387358,
+          "relative_source_position_replica": [
+            0.2961496114730835,
+            0.0,
+            -0.749184787273407
+          ],
+          "source_position_pyroom": [
+            10.796149253845215,
+            9.750815391540527,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 253575,
+          "segment_end_sample": 255780,
+          "fraction": 0.9359805510534847,
+          "relative_source_position_replica": [
+            0.2855466902256012,
+            0.0,
+            -0.7532463669776917
+          ],
+          "source_position_pyroom": [
+            10.78554630279541,
+            9.746753692626953,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 255780,
+          "segment_end_sample": 257985,
+          "fraction": 0.9440842787682334,
+          "relative_source_position_replica": [
+            0.27488812804222107,
+            0.0,
+            -0.7571578621864319
+          ],
+          "source_position_pyroom": [
+            10.774888038635254,
+            9.742841720581055,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 257985,
+          "segment_end_sample": 260190,
+          "fraction": 0.9521880064829822,
+          "relative_source_position_replica": [
+            0.26417601108551025,
+            0.0,
+            -0.7609186172485352
+          ],
+          "source_position_pyroom": [
+            10.764176368713379,
+            9.739081382751465,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 260190,
+          "segment_end_sample": 262395,
+          "fraction": 0.960291734197731,
+          "relative_source_position_replica": [
+            0.25341251492500305,
+            0.0,
+            -0.7645277976989746
+          ],
+          "source_position_pyroom": [
+            10.753412246704102,
+            9.735471725463867,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 262395,
+          "segment_end_sample": 264600,
+          "fraction": 0.9683954619124797,
+          "relative_source_position_replica": [
+            0.24259977042675018,
+            0.0,
+            -0.7679847478866577
+          ],
+          "source_position_pyroom": [
+            10.742599487304688,
+            9.732015609741211,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 264600,
+          "segment_end_sample": 266805,
+          "fraction": 0.9764991896272285,
+          "relative_source_position_replica": [
+            0.23173992335796356,
+            0.0,
+            -0.7712887525558472
+          ],
+          "source_position_pyroom": [
+            10.73173999786377,
+            9.728711128234863,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 266805,
+          "segment_end_sample": 269010,
+          "fraction": 0.9846029173419774,
+          "relative_source_position_replica": [
+            0.2208351343870163,
+            0.0,
+            -0.7744392156600952
+          ],
+          "source_position_pyroom": [
+            10.720834732055664,
+            9.725561141967773,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 269010,
+          "segment_end_sample": 271215,
+          "fraction": 0.9927066450567261,
+          "relative_source_position_replica": [
+            0.2098875790834427,
+            0.0,
+            -0.7774355411529541
+          ],
+          "source_position_pyroom": [
+            10.709887504577637,
+            9.722564697265625,
+            5.0
+          ]
+        },
+        {
+          "segment_start_sample": 271215,
+          "segment_end_sample": 272097,
+          "fraction": 0.9983792544570502,
+          "relative_source_position_replica": [
+            0.2021999955177307,
+            0.0,
+            -0.7794409394264221
+          ],
+          "source_position_pyroom": [
+            10.702199935913086,
+            9.720559120178223,
+            5.0
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": 1,
+      "class": "Traffic_noise_and_roadway_noise",
+      "audio_path": "FSDKaggle2019.audio_train_curated/14a60900.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/14a60900.wav",
+      "start_time": 3.48,
+      "end_time": 7.65,
+      "gain": 1.23,
+      "is_motion_event": false,
+      "relative_source_position_replica": [
+        2.8499999046325684,
+        0.0,
+        -2.390000104904175
+      ],
+      "distance_from_listener": 3.719489336013794,
+      "azimuth_deg_replica_listener": 50.01691885437573,
+      "foa_written_samples": 186102,
+      "foa_peak_before_mix": 0.037224434316158295,
+      "source_position_pyroom": [
+        13.350000381469727,
+        8.109999656677246,
+        5.0
+      ]
+    }
+  ]
+}

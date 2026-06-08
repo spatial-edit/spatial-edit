@@ -1,0 +1,270 @@
+{
+  "sample_id": "00005700",
+  "edit_type": "add_event",
+  "duration": 4.9,
+  "room": "large",
+  "room_dims": {
+    "x": 21,
+    "y": 10,
+    "z": 21
+  },
+  "captions": [
+    "Add a Burping and eructation sound directly to your left, nearby.",
+    "add a Burping and eructation sound directly to your left, nearby.",
+    "Add the sound of Burping and eructation directly to your left, nearby."
+  ],
+  "original_scene": [
+    {
+      "event_id": 0,
+      "class": "Car_passing_by",
+      "audio_path": "FSDKaggle2019.audio_train_curated/4287c036.wav",
+      "audio_duration": 23.47,
+      "position": {
+        "x": -1.8,
+        "y": 0.0,
+        "z": -4.56
+      },
+      "start_time": 0.39,
+      "end_time": 4.85,
+      "gain": 0.77,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Zipper_(clothing)",
+      "audio_path": "FSDKaggle2019.audio_train_curated/ae1d4d55.wav",
+      "audio_duration": 0.72,
+      "position": {
+        "x": 0.84,
+        "y": 0.0,
+        "z": 4.75
+      },
+      "start_time": 0.67,
+      "end_time": 1.39,
+      "gain": 1.04,
+      "domain": "audio"
+    }
+  ],
+  "target_scene": [
+    {
+      "event_id": 0,
+      "class": "Car_passing_by",
+      "audio_path": "FSDKaggle2019.audio_train_curated/4287c036.wav",
+      "audio_duration": 23.47,
+      "position": {
+        "x": -1.8,
+        "y": 0.0,
+        "z": -4.56
+      },
+      "start_time": 0.39,
+      "end_time": 4.85,
+      "gain": 0.77,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Zipper_(clothing)",
+      "audio_path": "FSDKaggle2019.audio_train_curated/ae1d4d55.wav",
+      "audio_duration": 0.72,
+      "position": {
+        "x": 0.84,
+        "y": 0.0,
+        "z": 4.75
+      },
+      "start_time": 0.67,
+      "end_time": 1.39,
+      "gain": 1.04,
+      "domain": "audio"
+    },
+    {
+      "event_id": 2,
+      "class": "Burping_and_eructation",
+      "audio_path": "FSDKaggle2019.audio_train_curated/55491b59.wav",
+      "audio_duration": 19.98,
+      "position": {
+        "x": -0.88,
+        "y": 0.0,
+        "z": 0.09
+      },
+      "start_time": 2.05,
+      "end_time": 4.85,
+      "gain": 0.76,
+      "domain": "audio"
+    }
+  ],
+  "edit_info": {
+    "type": "add_event",
+    "added": {
+      "event_id": 2,
+      "class": "Burping_and_eructation",
+      "audio_path": "FSDKaggle2019.audio_train_curated/55491b59.wav",
+      "audio_duration": 19.98,
+      "position": {
+        "x": -0.88,
+        "y": 0.0,
+        "z": 0.09
+      },
+      "start_time": 2.05,
+      "end_time": 4.85,
+      "gain": 0.76,
+      "domain": "audio"
+    }
+  },
+  "original_text": "Car passing by in directly in front, a moderate distance away; Zipper (clothing) in directly behind, a moderate distance away",
+  "target_text": "Car passing by in directly in front, a moderate distance away; Zipper (clothing) in directly behind, a moderate distance away; Burping and eructation in directly to your left, nearby",
+  "renderer": "pyroomacoustics",
+  "outputs": [
+    "foa"
+  ],
+  "coordinate_mapping": {
+    "metadata": "+X right, +Y up, -Z front, +Z back",
+    "pyroom": "x right, y back, z up",
+    "metadata_room_dims": "x=length, y=height, z=width",
+    "pyroom_room_dim": "[length, width, height]",
+    "room_position": [
+      "listener_origin.x + metadata.x",
+      "listener_origin.y + metadata.z",
+      "listener_origin.z + metadata.y"
+    ]
+  },
+  "room_dim": [
+    21.0,
+    21.0,
+    10.0
+  ],
+  "listener_origin_pyroom": [
+    10.5,
+    10.5,
+    5.0
+  ],
+  "absorption": 0.8,
+  "max_order": 2,
+  "sound_speed": 343.0,
+  "ir_seconds": 0.35,
+  "ir_trim_ms": 220.0,
+  "late_reverb_start_ms": 20.0,
+  "late_reverb_gain_db": -35.0,
+  "foa_format": "ambiX-like ACN/SN3D order W,Y,Z,X",
+  "foa_method": "pyroom center RIR convolution with analytic direction encoding",
+  "foa_pair_peak_before_save": 0.647807776927948,
+  "foa_save_scale": 1.3757953668914882,
+  "origin_rendered_events": [
+    {
+      "event_id": 0,
+      "class": "Car_passing_by",
+      "audio_path": "FSDKaggle2019.audio_train_curated/4287c036.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/4287c036.wav",
+      "start_time": 0.39,
+      "end_time": 4.85,
+      "gain": 0.77,
+      "relative_source_position_replica": [
+        -1.7999999523162842,
+        0.0,
+        -4.559999942779541
+      ],
+      "source_position_pyroom": [
+        8.699999809265137,
+        5.940000057220459,
+        5.0
+      ],
+      "distance_from_listener": 4.902407646179199,
+      "azimuth_deg_replica_listener": -21.540975645712827,
+      "foa_written_samples": 198891,
+      "foa_peak_before_mix": 0.005148039665073156
+    },
+    {
+      "event_id": 1,
+      "class": "Zipper_(clothing)",
+      "audio_path": "FSDKaggle2019.audio_train_curated/ae1d4d55.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/ae1d4d55.wav",
+      "start_time": 0.67,
+      "end_time": 1.39,
+      "gain": 1.04,
+      "relative_source_position_replica": [
+        0.8399999737739563,
+        0.0,
+        4.75
+      ],
+      "source_position_pyroom": [
+        11.34000015258789,
+        15.25,
+        5.0
+      ],
+      "distance_from_listener": 4.823701858520508,
+      "azimuth_deg_replica_listener": 169.97137833753138,
+      "foa_written_samples": 37845,
+      "foa_peak_before_mix": 0.17799760401248932
+    }
+  ],
+  "target_rendered_events": [
+    {
+      "event_id": 0,
+      "class": "Car_passing_by",
+      "audio_path": "FSDKaggle2019.audio_train_curated/4287c036.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/4287c036.wav",
+      "start_time": 0.39,
+      "end_time": 4.85,
+      "gain": 0.77,
+      "relative_source_position_replica": [
+        -1.7999999523162842,
+        0.0,
+        -4.559999942779541
+      ],
+      "source_position_pyroom": [
+        8.699999809265137,
+        5.940000057220459,
+        5.0
+      ],
+      "distance_from_listener": 4.902407646179199,
+      "azimuth_deg_replica_listener": -21.540975645712827,
+      "foa_written_samples": 198891,
+      "foa_peak_before_mix": 0.005148039665073156
+    },
+    {
+      "event_id": 1,
+      "class": "Zipper_(clothing)",
+      "audio_path": "FSDKaggle2019.audio_train_curated/ae1d4d55.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/ae1d4d55.wav",
+      "start_time": 0.67,
+      "end_time": 1.39,
+      "gain": 1.04,
+      "relative_source_position_replica": [
+        0.8399999737739563,
+        0.0,
+        4.75
+      ],
+      "source_position_pyroom": [
+        11.34000015258789,
+        15.25,
+        5.0
+      ],
+      "distance_from_listener": 4.823701858520508,
+      "azimuth_deg_replica_listener": 169.97137833753138,
+      "foa_written_samples": 37845,
+      "foa_peak_before_mix": 0.17799760401248932
+    },
+    {
+      "event_id": 2,
+      "class": "Burping_and_eructation",
+      "audio_path": "FSDKaggle2019.audio_train_curated/55491b59.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/55491b59.wav",
+      "start_time": 2.05,
+      "end_time": 4.85,
+      "gain": 0.76,
+      "relative_source_position_replica": [
+        -0.8799999952316284,
+        0.0,
+        0.09000000357627869
+      ],
+      "source_position_pyroom": [
+        9.619999885559082,
+        10.59000015258789,
+        5.0
+      ],
+      "distance_from_listener": 0.8845902681350708,
+      "azimuth_deg_replica_listener": -95.83949257337774,
+      "foa_written_samples": 125685,
+      "foa_peak_before_mix": 0.6473414301872253
+    }
+  ]
+}

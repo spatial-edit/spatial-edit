@@ -1,0 +1,245 @@
+{
+  "sample_id": "00004656",
+  "edit_type": "angle_change_plane",
+  "duration": 6.6,
+  "room": "large",
+  "room_dims": {
+    "x": 21,
+    "y": 10,
+    "z": 21
+  },
+  "captions": [
+    "Move the Squeak sound around you from directly to your left to behind on the right.",
+    "Move the Squeak around you from directly to your left to behind on the right.",
+    "Move the Squeak to behind on the right, while keeping the same distance."
+  ],
+  "original_scene": [
+    {
+      "event_id": 0,
+      "class": "Drip",
+      "audio_path": "FSDKaggle2019.audio_train_curated/f098f1a2.wav",
+      "audio_duration": 23.39,
+      "position": {
+        "x": -0.51,
+        "y": 0.0,
+        "z": -0.63
+      },
+      "start_time": 2.41,
+      "end_time": 6.55,
+      "gain": 1.24,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Squeak",
+      "audio_path": "FSDKaggle2019.audio_train_curated/68ec3b17.wav",
+      "audio_duration": 12.68,
+      "position": {
+        "x": -6.12,
+        "y": 0.0,
+        "z": -0.96
+      },
+      "start_time": 2.74,
+      "end_time": 6.55,
+      "gain": 1.17,
+      "domain": "audio"
+    }
+  ],
+  "target_scene": [
+    {
+      "event_id": 0,
+      "class": "Drip",
+      "audio_path": "FSDKaggle2019.audio_train_curated/f098f1a2.wav",
+      "audio_duration": 23.39,
+      "position": {
+        "x": -0.51,
+        "y": 0.0,
+        "z": -0.63
+      },
+      "start_time": 2.41,
+      "end_time": 6.55,
+      "gain": 1.24,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Squeak",
+      "audio_path": "FSDKaggle2019.audio_train_curated/68ec3b17.wav",
+      "audio_duration": 12.68,
+      "position": {
+        "x": 5.53,
+        "y": 0,
+        "z": 2.8
+      },
+      "start_time": 2.74,
+      "end_time": 6.55,
+      "gain": 1.17,
+      "domain": "audio"
+    }
+  ],
+  "edit_info": {
+    "type": "angle_change_plane",
+    "event": {
+      "event_id": 1,
+      "class": "Squeak",
+      "audio_path": "FSDKaggle2019.audio_train_curated/68ec3b17.wav",
+      "audio_duration": 12.68,
+      "position": {
+        "x": 5.53,
+        "y": 0,
+        "z": 2.8
+      },
+      "start_time": 2.74,
+      "end_time": 6.55,
+      "gain": 1.17,
+      "domain": "audio"
+    },
+    "old_position": {
+      "x": -6.12,
+      "y": 0.0,
+      "z": -0.96
+    },
+    "new_position": {
+      "x": 5.53,
+      "y": 0,
+      "z": 2.8
+    },
+    "old_azimuth_deg": -81.1,
+    "new_azimuth_deg": -243.1,
+    "keep_distance": 6.19
+  },
+  "original_text": "Drip in ahead on the left, nearby; Squeak in directly to your left, a fair distance away",
+  "target_text": "Drip in ahead on the left, nearby; Squeak in behind on the right, a fair distance away",
+  "renderer": "pyroomacoustics",
+  "outputs": [
+    "foa"
+  ],
+  "coordinate_mapping": {
+    "metadata": "+X right, +Y up, -Z front, +Z back",
+    "pyroom": "x right, y back, z up",
+    "metadata_room_dims": "x=length, y=height, z=width",
+    "pyroom_room_dim": "[length, width, height]",
+    "room_position": [
+      "listener_origin.x + metadata.x",
+      "listener_origin.y + metadata.z",
+      "listener_origin.z + metadata.y"
+    ]
+  },
+  "room_dim": [
+    21.0,
+    21.0,
+    10.0
+  ],
+  "listener_origin_pyroom": [
+    10.5,
+    10.5,
+    5.0
+  ],
+  "absorption": 0.8,
+  "max_order": 2,
+  "sound_speed": 343.0,
+  "ir_seconds": 0.35,
+  "ir_trim_ms": 220.0,
+  "late_reverb_start_ms": 20.0,
+  "late_reverb_gain_db": -35.0,
+  "foa_format": "ambiX-like ACN/SN3D order W,Y,Z,X",
+  "foa_method": "pyroom center RIR convolution with analytic direction encoding",
+  "foa_pair_peak_before_save": 0.5306927561759949,
+  "foa_save_scale": 1.6794104079275918,
+  "origin_rendered_events": [
+    {
+      "event_id": 0,
+      "class": "Drip",
+      "audio_path": "FSDKaggle2019.audio_train_curated/f098f1a2.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/f098f1a2.wav",
+      "start_time": 2.41,
+      "end_time": 6.55,
+      "gain": 1.24,
+      "relative_source_position_replica": [
+        -0.5099999904632568,
+        0.0,
+        -0.6299999952316284
+      ],
+      "source_position_pyroom": [
+        9.989999771118164,
+        9.869999885559082,
+        5.0
+      ],
+      "distance_from_listener": 0.8105553388595581,
+      "azimuth_deg_replica_listener": -38.99099373062469,
+      "foa_written_samples": 184779,
+      "foa_peak_before_mix": 0.5258864760398865
+    },
+    {
+      "event_id": 1,
+      "class": "Squeak",
+      "audio_path": "FSDKaggle2019.audio_train_curated/68ec3b17.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/68ec3b17.wav",
+      "start_time": 2.74,
+      "end_time": 6.55,
+      "gain": 1.17,
+      "relative_source_position_replica": [
+        -6.119999885559082,
+        0.0,
+        -0.9599999785423279
+      ],
+      "source_position_pyroom": [
+        4.380000114440918,
+        9.539999961853027,
+        5.0
+      ],
+      "distance_from_listener": 6.194836616516113,
+      "azimuth_deg_replica_listener": -81.08507307488867,
+      "foa_written_samples": 170226,
+      "foa_peak_before_mix": 0.03297329321503639
+    }
+  ],
+  "target_rendered_events": [
+    {
+      "event_id": 0,
+      "class": "Drip",
+      "audio_path": "FSDKaggle2019.audio_train_curated/f098f1a2.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/f098f1a2.wav",
+      "start_time": 2.41,
+      "end_time": 6.55,
+      "gain": 1.24,
+      "relative_source_position_replica": [
+        -0.5099999904632568,
+        0.0,
+        -0.6299999952316284
+      ],
+      "source_position_pyroom": [
+        9.989999771118164,
+        9.869999885559082,
+        5.0
+      ],
+      "distance_from_listener": 0.8105553388595581,
+      "azimuth_deg_replica_listener": -38.99099373062469,
+      "foa_written_samples": 184779,
+      "foa_peak_before_mix": 0.5258864760398865
+    },
+    {
+      "event_id": 1,
+      "class": "Squeak",
+      "audio_path": "FSDKaggle2019.audio_train_curated/68ec3b17.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/68ec3b17.wav",
+      "start_time": 2.74,
+      "end_time": 6.55,
+      "gain": 1.17,
+      "relative_source_position_replica": [
+        5.53000020980835,
+        0.0,
+        2.799999952316284
+      ],
+      "source_position_pyroom": [
+        16.030000686645508,
+        13.300000190734863,
+        5.0
+      ],
+      "distance_from_listener": 6.198459625244141,
+      "azimuth_deg_replica_listener": 116.85442007122117,
+      "foa_written_samples": 170226,
+      "foa_peak_before_mix": 0.030373122543096542
+    }
+  ]
+}

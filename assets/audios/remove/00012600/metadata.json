@@ -1,0 +1,346 @@
+{
+  "sample_id": "00012600",
+  "edit_type": "remove_event",
+  "duration": 6.5,
+  "room": "large",
+  "room_dims": {
+    "x": 21,
+    "y": 10,
+    "z": 21
+  },
+  "captions": [
+    "cut out the tapping clicking clanking.",
+    "Delete the tapping clicking clanking sound event entirely.",
+    "Remove the tapping clicking clanking sound."
+  ],
+  "original_scene": [
+    {
+      "event_id": 0,
+      "class": "tapping clicking clanking",
+      "audio_path": "pico_sliced/syn_4241_seg1.wav",
+      "audio_duration": 3.44,
+      "position": {
+        "x": 0.24,
+        "y": 0.0,
+        "z": 0.76
+      },
+      "start_time": 2.16,
+      "end_time": 5.6,
+      "gain": 1.06,
+      "domain": "audio"
+    },
+    {
+      "event_id": 2,
+      "class": "Strum",
+      "audio_path": "FSDKaggle2019.audio_train_curated/35f9b702.wav",
+      "audio_duration": 7.12,
+      "position": {
+        "x": -1.31,
+        "y": 0.0,
+        "z": -0.78
+      },
+      "start_time": 2.91,
+      "end_time": 6.45,
+      "gain": 1.03,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Male_speech_and_man_speaking",
+      "audio_path": "FSDKaggle2019.audio_train_curated/59757211.wav",
+      "audio_duration": 1.01,
+      "position": {
+        "x": -6.77,
+        "y": 0.0,
+        "z": 7.1
+      },
+      "start_time": 3.69,
+      "end_time": 4.7,
+      "gain": 0.87,
+      "domain": "audio"
+    },
+    {
+      "event_id": 3,
+      "class": "burping belching",
+      "audio_path": "pico_sliced/syn_1922_seg0.wav",
+      "audio_duration": 3.51,
+      "position": {
+        "x": 0.77,
+        "y": 0.0,
+        "z": 0.6
+      },
+      "start_time": 4.41,
+      "end_time": 6.45,
+      "gain": 1.26,
+      "domain": "audio"
+    }
+  ],
+  "target_scene": [
+    {
+      "event_id": 2,
+      "class": "Strum",
+      "audio_path": "FSDKaggle2019.audio_train_curated/35f9b702.wav",
+      "audio_duration": 7.12,
+      "position": {
+        "x": -1.31,
+        "y": 0.0,
+        "z": -0.78
+      },
+      "start_time": 2.91,
+      "end_time": 6.45,
+      "gain": 1.03,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Male_speech_and_man_speaking",
+      "audio_path": "FSDKaggle2019.audio_train_curated/59757211.wav",
+      "audio_duration": 1.01,
+      "position": {
+        "x": -6.77,
+        "y": 0.0,
+        "z": 7.1
+      },
+      "start_time": 3.69,
+      "end_time": 4.7,
+      "gain": 0.87,
+      "domain": "audio"
+    },
+    {
+      "event_id": 3,
+      "class": "burping belching",
+      "audio_path": "pico_sliced/syn_1922_seg0.wav",
+      "audio_duration": 3.51,
+      "position": {
+        "x": 0.77,
+        "y": 0.0,
+        "z": 0.6
+      },
+      "start_time": 4.41,
+      "end_time": 6.45,
+      "gain": 1.26,
+      "domain": "audio"
+    }
+  ],
+  "edit_info": {
+    "type": "remove_event",
+    "removed": {
+      "event_id": 0,
+      "class": "tapping clicking clanking",
+      "audio_path": "pico_sliced/syn_4241_seg1.wav",
+      "audio_duration": 3.44,
+      "position": {
+        "x": 0.24,
+        "y": 0.0,
+        "z": 0.76
+      },
+      "start_time": 2.16,
+      "end_time": 5.6,
+      "gain": 1.06,
+      "domain": "audio"
+    }
+  },
+  "original_text": "tapping clicking clanking in directly behind, nearby; Strum in ahead on the left, a short distance away; Male speech and man speaking in behind on the left, a fair distance away; burping belching in behind on the right, nearby",
+  "target_text": "Strum in ahead on the left, a short distance away; Male speech and man speaking in behind on the left, a fair distance away; burping belching in behind on the right, nearby",
+  "renderer": "pyroomacoustics",
+  "outputs": [
+    "foa"
+  ],
+  "coordinate_mapping": {
+    "metadata": "+X right, +Y up, -Z front, +Z back",
+    "pyroom": "x right, y back, z up",
+    "metadata_room_dims": "x=length, y=height, z=width",
+    "pyroom_room_dim": "[length, width, height]",
+    "room_position": [
+      "listener_origin.x + metadata.x",
+      "listener_origin.y + metadata.z",
+      "listener_origin.z + metadata.y"
+    ]
+  },
+  "room_dim": [
+    21.0,
+    21.0,
+    10.0
+  ],
+  "listener_origin_pyroom": [
+    10.5,
+    10.5,
+    5.0
+  ],
+  "absorption": 0.8,
+  "max_order": 2,
+  "sound_speed": 343.0,
+  "ir_seconds": 0.35,
+  "ir_trim_ms": 220.0,
+  "late_reverb_start_ms": 20.0,
+  "late_reverb_gain_db": -35.0,
+  "foa_format": "ambiX-like ACN/SN3D order W,Y,Z,X",
+  "foa_method": "pyroom center RIR convolution with analytic direction encoding",
+  "foa_pair_peak_before_save": 0.6657941937446594,
+  "foa_save_scale": 1.3386282825944134,
+  "origin_rendered_events": [
+    {
+      "event_id": 0,
+      "class": "tapping clicking clanking",
+      "audio_path": "pico_sliced/syn_4241_seg1.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/pico_sliced/syn_4241_seg1.wav",
+      "start_time": 2.16,
+      "end_time": 5.6,
+      "gain": 1.06,
+      "relative_source_position_replica": [
+        0.23999999463558197,
+        0.0,
+        0.7599999904632568
+      ],
+      "source_position_pyroom": [
+        10.739999771118164,
+        11.260000228881836,
+        5.0
+      ],
+      "distance_from_listener": 0.7969943881034851,
+      "azimuth_deg_replica_listener": 162.4744317875694,
+      "foa_written_samples": 157283,
+      "foa_peak_before_mix": 0.5485374331474304
+    },
+    {
+      "event_id": 2,
+      "class": "Strum",
+      "audio_path": "FSDKaggle2019.audio_train_curated/35f9b702.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/35f9b702.wav",
+      "start_time": 2.91,
+      "end_time": 6.45,
+      "gain": 1.03,
+      "relative_source_position_replica": [
+        -1.309999942779541,
+        0.0,
+        -0.7799999713897705
+      ],
+      "source_position_pyroom": [
+        9.190000534057617,
+        9.720000267028809,
+        5.0
+      ],
+      "distance_from_listener": 1.5246310234069824,
+      "azimuth_deg_replica_listener": -59.22959164491255,
+      "foa_written_samples": 158319,
+      "foa_peak_before_mix": 0.43016430735588074
+    },
+    {
+      "event_id": 1,
+      "class": "Male_speech_and_man_speaking",
+      "audio_path": "FSDKaggle2019.audio_train_curated/59757211.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/59757211.wav",
+      "start_time": 3.69,
+      "end_time": 4.7,
+      "gain": 0.87,
+      "relative_source_position_replica": [
+        -6.769999980926514,
+        0.0,
+        7.099999904632568
+      ],
+      "source_position_pyroom": [
+        3.7300000190734863,
+        17.600000381469727,
+        5.0
+      ],
+      "distance_from_listener": 9.810346603393555,
+      "azimuth_deg_replica_listener": -136.36294423371768,
+      "foa_written_samples": 50995,
+      "foa_peak_before_mix": 0.06379184126853943
+    },
+    {
+      "event_id": 3,
+      "class": "burping belching",
+      "audio_path": "pico_sliced/syn_1922_seg0.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/pico_sliced/syn_1922_seg0.wav",
+      "start_time": 4.41,
+      "end_time": 6.45,
+      "gain": 1.26,
+      "relative_source_position_replica": [
+        0.7699999809265137,
+        0.0,
+        0.6000000238418579
+      ],
+      "source_position_pyroom": [
+        11.270000457763672,
+        11.100000381469727,
+        5.0
+      ],
+      "distance_from_listener": 0.9761659502983093,
+      "azimuth_deg_replica_listener": 127.92646411698668,
+      "foa_written_samples": 92169,
+      "foa_peak_before_mix": 0.6714389324188232
+    }
+  ],
+  "target_rendered_events": [
+    {
+      "event_id": 2,
+      "class": "Strum",
+      "audio_path": "FSDKaggle2019.audio_train_curated/35f9b702.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/35f9b702.wav",
+      "start_time": 2.91,
+      "end_time": 6.45,
+      "gain": 1.03,
+      "relative_source_position_replica": [
+        -1.309999942779541,
+        0.0,
+        -0.7799999713897705
+      ],
+      "source_position_pyroom": [
+        9.190000534057617,
+        9.720000267028809,
+        5.0
+      ],
+      "distance_from_listener": 1.5246310234069824,
+      "azimuth_deg_replica_listener": -59.22959164491255,
+      "foa_written_samples": 158319,
+      "foa_peak_before_mix": 0.43016430735588074
+    },
+    {
+      "event_id": 1,
+      "class": "Male_speech_and_man_speaking",
+      "audio_path": "FSDKaggle2019.audio_train_curated/59757211.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/59757211.wav",
+      "start_time": 3.69,
+      "end_time": 4.7,
+      "gain": 0.87,
+      "relative_source_position_replica": [
+        -6.769999980926514,
+        0.0,
+        7.099999904632568
+      ],
+      "source_position_pyroom": [
+        3.7300000190734863,
+        17.600000381469727,
+        5.0
+      ],
+      "distance_from_listener": 9.810346603393555,
+      "azimuth_deg_replica_listener": -136.36294423371768,
+      "foa_written_samples": 50995,
+      "foa_peak_before_mix": 0.06379184126853943
+    },
+    {
+      "event_id": 3,
+      "class": "burping belching",
+      "audio_path": "pico_sliced/syn_1922_seg0.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/pico_sliced/syn_1922_seg0.wav",
+      "start_time": 4.41,
+      "end_time": 6.45,
+      "gain": 1.26,
+      "relative_source_position_replica": [
+        0.7699999809265137,
+        0.0,
+        0.6000000238418579
+      ],
+      "source_position_pyroom": [
+        11.270000457763672,
+        11.100000381469727,
+        5.0
+      ],
+      "distance_from_listener": 0.9761659502983093,
+      "azimuth_deg_replica_listener": 127.92646411698668,
+      "foa_written_samples": 92169,
+      "foa_peak_before_mix": 0.6714389324188232
+    }
+  ]
+}

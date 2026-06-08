@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spatial Audio Editing Demo</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./assets/vendor/omnitone.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>SpatialEdit Demo</h1>
+      <p class="intro">
+        Spatial audio editing modifies an existing soundfield according to a user's instruction while preserving the rest of the scene. Unlike conventional audio editing, it must reason jointly about audio events, spatial information, dynamic changes, and environmental information in first-order Ambisonic (FOA) waveforms. Existing language-guided editors mainly target conventional audio or rely on sequential operations, and therefore do not directly support one-stage editing for complex 3D spatial instructions. We present SpatialEdit, the first one-stage multi-task framework for instruction-guided 3D FOA spatial audio editing. We build paired FOA supervision from open-source speech and sound-effect corpora using controllable room simulation, covering more than ten single-operation and compound tasks across the four editing axes. To handle this heterogeneous edit space, SpatialEdit uses Spatial Edit Mixture-of-Experts (SE-MoE) with dual-level routing, selecting task-aware expert combinations for compound instructions and frame-level routed/null experts for local edit decisions. We further introduce Spatial Preference Optimization (SPO), a Direct Preference Optimization (DPO)-based alignment objective with edit-specific negative targets, and adopt staged training to improve natural-language grounding. Experiments show that SpatialEdit achieves better editing quality than existing general audio editors and spatial audio baselines across all tasks. 
+      </p>
+      <img class="hero-img" src="./assets/pics/model.png" alt="Model overview">
+    </div>
+  </header>
+
+  <nav class="task-nav" aria-label="Editing tasks">
+    <div id="taskNav" class="task-nav-inner"></div>
+  </nav>
+
+  <main id="demoRoot" class="demo-root"></main>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

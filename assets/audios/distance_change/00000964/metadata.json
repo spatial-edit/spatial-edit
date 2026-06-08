@@ -1,0 +1,395 @@
+{
+  "sample_id": "00000964",
+  "edit_type": "distance_change",
+  "duration": 8.1,
+  "room": "large",
+  "room_dims": {
+    "x": 21,
+    "y": 10,
+    "z": 21
+  },
+  "captions": [
+    "Take the Mechanical fan from ahead on the left, a short distance away and push it farther to ahead on the left, a fair distance away.",
+    "Push the Mechanical fan farther out so it's ahead on the left, a fair distance away.",
+    "Push the Mechanical fan sound farther away to ahead on the left, a fair distance away."
+  ],
+  "original_scene": [
+    {
+      "event_id": 3,
+      "class": "Mechanical_fan",
+      "audio_path": "FSDKaggle2019.audio_train_curated/fe93e661.wav",
+      "audio_duration": 11.87,
+      "position": {
+        "x": -0.56,
+        "y": 0.0,
+        "z": -0.83
+      },
+      "start_time": 3.25,
+      "end_time": 8.05,
+      "gain": 1.05,
+      "domain": "audio"
+    },
+    {
+      "event_id": 2,
+      "class": "sneeze",
+      "audio_path": "pico_sliced/syn_522_seg2.wav",
+      "audio_duration": 2.24,
+      "position": {
+        "x": 1.4,
+        "y": 0.0,
+        "z": -4.73
+      },
+      "start_time": 4.2,
+      "end_time": 6.44,
+      "gain": 0.94,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Glockenspiel",
+      "audio_path": "FSDKaggle2019.audio_train_curated/d84f3e45.wav",
+      "audio_duration": 3.42,
+      "position": {
+        "x": -0.09,
+        "y": 0.0,
+        "z": -5.67
+      },
+      "start_time": 4.5,
+      "end_time": 7.92,
+      "gain": 0.94,
+      "domain": "audio"
+    },
+    {
+      "event_id": 0,
+      "class": "Harmonica",
+      "audio_path": "FSDKaggle2019.audio_train_curated/4be944e5.wav",
+      "audio_duration": 1.68,
+      "position": {
+        "x": 0.48,
+        "y": 0.0,
+        "z": 4.76
+      },
+      "start_time": 6.08,
+      "end_time": 7.76,
+      "gain": 0.95,
+      "domain": "audio"
+    }
+  ],
+  "target_scene": [
+    {
+      "event_id": 3,
+      "class": "Mechanical_fan",
+      "audio_path": "FSDKaggle2019.audio_train_curated/fe93e661.wav",
+      "audio_duration": 11.87,
+      "position": {
+        "x": -4.84,
+        "y": 0,
+        "z": -7.18
+      },
+      "start_time": 3.25,
+      "end_time": 8.05,
+      "gain": 1.05,
+      "domain": "audio"
+    },
+    {
+      "event_id": 2,
+      "class": "sneeze",
+      "audio_path": "pico_sliced/syn_522_seg2.wav",
+      "audio_duration": 2.24,
+      "position": {
+        "x": 1.4,
+        "y": 0.0,
+        "z": -4.73
+      },
+      "start_time": 4.2,
+      "end_time": 6.44,
+      "gain": 0.94,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Glockenspiel",
+      "audio_path": "FSDKaggle2019.audio_train_curated/d84f3e45.wav",
+      "audio_duration": 3.42,
+      "position": {
+        "x": -0.09,
+        "y": 0.0,
+        "z": -5.67
+      },
+      "start_time": 4.5,
+      "end_time": 7.92,
+      "gain": 0.94,
+      "domain": "audio"
+    },
+    {
+      "event_id": 0,
+      "class": "Harmonica",
+      "audio_path": "FSDKaggle2019.audio_train_curated/4be944e5.wav",
+      "audio_duration": 1.68,
+      "position": {
+        "x": 0.48,
+        "y": 0.0,
+        "z": 4.76
+      },
+      "start_time": 6.08,
+      "end_time": 7.76,
+      "gain": 0.95,
+      "domain": "audio"
+    }
+  ],
+  "edit_info": {
+    "type": "distance_change",
+    "event": {
+      "event_id": 3,
+      "class": "Mechanical_fan",
+      "audio_path": "FSDKaggle2019.audio_train_curated/fe93e661.wav",
+      "audio_duration": 11.87,
+      "position": {
+        "x": -4.84,
+        "y": 0,
+        "z": -7.18
+      },
+      "start_time": 3.25,
+      "end_time": 8.05,
+      "gain": 1.05,
+      "domain": "audio"
+    },
+    "old_position": {
+      "x": -0.56,
+      "y": 0.0,
+      "z": -0.83
+    },
+    "new_position": {
+      "x": -4.84,
+      "y": 0,
+      "z": -7.18
+    },
+    "direction": "farther"
+  },
+  "original_text": "Mechanical fan in ahead on the left, a short distance away; sneeze in directly in front, a moderate distance away; Glockenspiel in directly in front, a fair distance away; Harmonica in directly behind, a moderate distance away",
+  "target_text": "Mechanical fan in ahead on the left, a fair distance away; sneeze in directly in front, a moderate distance away; Glockenspiel in directly in front, a fair distance away; Harmonica in directly behind, a moderate distance away",
+  "renderer": "pyroomacoustics",
+  "outputs": [
+    "foa"
+  ],
+  "coordinate_mapping": {
+    "metadata": "+X right, +Y up, -Z front, +Z back",
+    "pyroom": "x right, y back, z up",
+    "metadata_room_dims": "x=length, y=height, z=width",
+    "pyroom_room_dim": "[length, width, height]",
+    "room_position": [
+      "listener_origin.x + metadata.x",
+      "listener_origin.y + metadata.z",
+      "listener_origin.z + metadata.y"
+    ]
+  },
+  "room_dim": [
+    21.0,
+    21.0,
+    10.0
+  ],
+  "listener_origin_pyroom": [
+    10.5,
+    10.5,
+    5.0
+  ],
+  "absorption": 0.8,
+  "max_order": 2,
+  "sound_speed": 343.0,
+  "ir_seconds": 0.35,
+  "ir_trim_ms": 220.0,
+  "late_reverb_start_ms": 20.0,
+  "late_reverb_gain_db": -35.0,
+  "foa_format": "ambiX-like ACN/SN3D order W,Y,Z,X",
+  "foa_method": "pyroom center RIR convolution with analytic direction encoding",
+  "foa_pair_peak_before_save": 0.22387582063674927,
+  "foa_save_scale": 3.9810057897223694,
+  "origin_rendered_events": [
+    {
+      "event_id": 3,
+      "class": "Mechanical_fan",
+      "audio_path": "FSDKaggle2019.audio_train_curated/fe93e661.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/fe93e661.wav",
+      "start_time": 3.25,
+      "end_time": 8.05,
+      "gain": 1.05,
+      "relative_source_position_replica": [
+        -0.5600000023841858,
+        0.0,
+        -0.8299999833106995
+      ],
+      "source_position_pyroom": [
+        9.9399995803833,
+        9.670000076293945,
+        5.0
+      ],
+      "distance_from_listener": 1.0012491941452026,
+      "azimuth_deg_replica_listener": -34.007493066982136,
+      "foa_written_samples": 213885,
+      "foa_peak_before_mix": 0.1005580723285675
+    },
+    {
+      "event_id": 2,
+      "class": "sneeze",
+      "audio_path": "pico_sliced/syn_522_seg2.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/pico_sliced/syn_522_seg2.wav",
+      "start_time": 4.2,
+      "end_time": 6.44,
+      "gain": 0.94,
+      "relative_source_position_replica": [
+        1.399999976158142,
+        0.0,
+        -4.730000019073486
+      ],
+      "source_position_pyroom": [
+        11.899999618530273,
+        5.769999980926514,
+        5.0
+      ],
+      "distance_from_listener": 4.9328389167785645,
+      "azimuth_deg_replica_listener": 16.487862377093812,
+      "foa_written_samples": 104876,
+      "foa_peak_before_mix": 0.06490282714366913
+    },
+    {
+      "event_id": 1,
+      "class": "Glockenspiel",
+      "audio_path": "FSDKaggle2019.audio_train_curated/d84f3e45.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/d84f3e45.wav",
+      "start_time": 4.5,
+      "end_time": 7.92,
+      "gain": 0.94,
+      "relative_source_position_replica": [
+        -0.09000000357627869,
+        0.0,
+        -5.670000076293945
+      ],
+      "source_position_pyroom": [
+        10.40999984741211,
+        4.829999923706055,
+        5.0
+      ],
+      "distance_from_listener": 5.670713901519775,
+      "azimuth_deg_replica_listener": -0.9093804730942893,
+      "foa_written_samples": 157033,
+      "foa_peak_before_mix": 0.16283240914344788
+    },
+    {
+      "event_id": 0,
+      "class": "Harmonica",
+      "audio_path": "FSDKaggle2019.audio_train_curated/4be944e5.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/4be944e5.wav",
+      "start_time": 6.08,
+      "end_time": 7.76,
+      "gain": 0.95,
+      "relative_source_position_replica": [
+        0.47999998927116394,
+        0.0,
+        4.760000228881836
+      ],
+      "source_position_pyroom": [
+        10.979999542236328,
+        15.260000228881836,
+        5.0
+      ],
+      "distance_from_listener": 4.784140586853027,
+      "azimuth_deg_replica_listener": 174.2417402384974,
+      "foa_written_samples": 80182,
+      "foa_peak_before_mix": 0.05332313850522041
+    }
+  ],
+  "target_rendered_events": [
+    {
+      "event_id": 3,
+      "class": "Mechanical_fan",
+      "audio_path": "FSDKaggle2019.audio_train_curated/fe93e661.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/fe93e661.wav",
+      "start_time": 3.25,
+      "end_time": 8.05,
+      "gain": 1.05,
+      "relative_source_position_replica": [
+        -4.840000152587891,
+        0.0,
+        -7.179999828338623
+      ],
+      "source_position_pyroom": [
+        5.659999847412109,
+        3.320000171661377,
+        5.0
+      ],
+      "distance_from_listener": 8.65898323059082,
+      "azimuth_deg_replica_listener": -33.983702709301376,
+      "foa_written_samples": 213885,
+      "foa_peak_before_mix": 0.011283788830041885
+    },
+    {
+      "event_id": 2,
+      "class": "sneeze",
+      "audio_path": "pico_sliced/syn_522_seg2.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/pico_sliced/syn_522_seg2.wav",
+      "start_time": 4.2,
+      "end_time": 6.44,
+      "gain": 0.94,
+      "relative_source_position_replica": [
+        1.399999976158142,
+        0.0,
+        -4.730000019073486
+      ],
+      "source_position_pyroom": [
+        11.899999618530273,
+        5.769999980926514,
+        5.0
+      ],
+      "distance_from_listener": 4.9328389167785645,
+      "azimuth_deg_replica_listener": 16.487862377093812,
+      "foa_written_samples": 104876,
+      "foa_peak_before_mix": 0.06490282714366913
+    },
+    {
+      "event_id": 1,
+      "class": "Glockenspiel",
+      "audio_path": "FSDKaggle2019.audio_train_curated/d84f3e45.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/d84f3e45.wav",
+      "start_time": 4.5,
+      "end_time": 7.92,
+      "gain": 0.94,
+      "relative_source_position_replica": [
+        -0.09000000357627869,
+        0.0,
+        -5.670000076293945
+      ],
+      "source_position_pyroom": [
+        10.40999984741211,
+        4.829999923706055,
+        5.0
+      ],
+      "distance_from_listener": 5.670713901519775,
+      "azimuth_deg_replica_listener": -0.9093804730942893,
+      "foa_written_samples": 157033,
+      "foa_peak_before_mix": 0.16283240914344788
+    },
+    {
+      "event_id": 0,
+      "class": "Harmonica",
+      "audio_path": "FSDKaggle2019.audio_train_curated/4be944e5.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/4be944e5.wav",
+      "start_time": 6.08,
+      "end_time": 7.76,
+      "gain": 0.95,
+      "relative_source_position_replica": [
+        0.47999998927116394,
+        0.0,
+        4.760000228881836
+      ],
+      "source_position_pyroom": [
+        10.979999542236328,
+        15.260000228881836,
+        5.0
+      ],
+      "distance_from_listener": 4.784140586853027,
+      "azimuth_deg_replica_listener": 174.2417402384974,
+      "foa_written_samples": 80182,
+      "foa_peak_before_mix": 0.05332313850522041
+    }
+  ]
+}

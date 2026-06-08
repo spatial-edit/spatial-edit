@@ -1,0 +1,214 @@
+{
+  "sample_id": "00026159",
+  "edit_type": "extract_event",
+  "duration": 7.4,
+  "room": "large",
+  "room_dims": {
+    "x": 21,
+    "y": 10,
+    "z": 21
+  },
+  "captions": [
+    "Extract the Chirp and tweet from the mix.",
+    "Keep just the Chirp and tweet sound.",
+    "Extract and keep only the Chirp and tweet."
+  ],
+  "original_scene": [
+    {
+      "event_id": 0,
+      "class": "Cutlery_and_silverware",
+      "audio_path": "FSDKaggle2019.audio_train_curated/77b76c18.wav",
+      "audio_duration": 5.06,
+      "position": {
+        "x": -0.39,
+        "y": 0.0,
+        "z": 0.8
+      },
+      "start_time": 2.73,
+      "end_time": 7.35,
+      "gain": 1.1,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Chirp_and_tweet",
+      "audio_path": "FSDKaggle2019.audio_train_curated/7cfccc1f.wav",
+      "audio_duration": 17.17,
+      "position": {
+        "x": -2.32,
+        "y": 0.0,
+        "z": -2.43
+      },
+      "start_time": 2.77,
+      "end_time": 7.35,
+      "gain": 1.24,
+      "domain": "audio"
+    }
+  ],
+  "target_scene": [
+    {
+      "event_id": 1,
+      "class": "Chirp_and_tweet",
+      "audio_path": "FSDKaggle2019.audio_train_curated/7cfccc1f.wav",
+      "audio_duration": 17.17,
+      "position": {
+        "x": -2.32,
+        "y": 0.0,
+        "z": -2.43
+      },
+      "start_time": 2.77,
+      "end_time": 7.35,
+      "gain": 1.24,
+      "domain": "audio"
+    }
+  ],
+  "edit_info": {
+    "type": "extract_event",
+    "kept_class": "Chirp_and_tweet",
+    "kept_events": [
+      {
+        "event_id": 1,
+        "class": "Chirp_and_tweet",
+        "audio_path": "FSDKaggle2019.audio_train_curated/7cfccc1f.wav",
+        "audio_duration": 17.17,
+        "position": {
+          "x": -2.32,
+          "y": 0.0,
+          "z": -2.43
+        },
+        "start_time": 2.77,
+        "end_time": 7.35,
+        "gain": 1.24,
+        "domain": "audio"
+      }
+    ],
+    "removed_events": [
+      {
+        "event_id": 0,
+        "class": "Cutlery_and_silverware",
+        "audio_path": "FSDKaggle2019.audio_train_curated/77b76c18.wav",
+        "audio_duration": 5.06,
+        "position": {
+          "x": -0.39,
+          "y": 0.0,
+          "z": 0.8
+        },
+        "start_time": 2.73,
+        "end_time": 7.35,
+        "gain": 1.1,
+        "domain": "audio"
+      }
+    ]
+  },
+  "original_text": "Cutlery and silverware in behind on the left, nearby; Chirp and tweet in ahead on the left, a moderate distance away",
+  "target_text": "Chirp and tweet in ahead on the left, a moderate distance away",
+  "renderer": "pyroomacoustics",
+  "outputs": [
+    "foa"
+  ],
+  "coordinate_mapping": {
+    "metadata": "+X right, +Y up, -Z front, +Z back",
+    "pyroom": "x right, y back, z up",
+    "metadata_room_dims": "x=length, y=height, z=width",
+    "pyroom_room_dim": "[length, width, height]",
+    "room_position": [
+      "listener_origin.x + metadata.x",
+      "listener_origin.y + metadata.z",
+      "listener_origin.z + metadata.y"
+    ]
+  },
+  "room_dim": [
+    21.0,
+    21.0,
+    10.0
+  ],
+  "listener_origin_pyroom": [
+    10.5,
+    10.5,
+    5.0
+  ],
+  "absorption": 0.8,
+  "max_order": 2,
+  "sound_speed": 343.0,
+  "ir_seconds": 0.35,
+  "ir_trim_ms": 220.0,
+  "late_reverb_start_ms": 20.0,
+  "late_reverb_gain_db": -35.0,
+  "foa_format": "ambiX-like ACN/SN3D order W,Y,Z,X",
+  "foa_method": "pyroom center RIR convolution with analytic direction encoding",
+  "foa_pair_peak_before_save": 0.950311541557312,
+  "foa_save_scale": 0.9378513247068624,
+  "origin_rendered_events": [
+    {
+      "event_id": 0,
+      "class": "Cutlery_and_silverware",
+      "audio_path": "FSDKaggle2019.audio_train_curated/77b76c18.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/77b76c18.wav",
+      "start_time": 2.73,
+      "end_time": 7.35,
+      "gain": 1.1,
+      "relative_source_position_replica": [
+        -0.38999998569488525,
+        0.0,
+        0.800000011920929
+      ],
+      "source_position_pyroom": [
+        10.109999656677246,
+        11.300000190734863,
+        5.0
+      ],
+      "distance_from_listener": 0.8899999856948853,
+      "azimuth_deg_replica_listener": -154.0107675802568,
+      "foa_written_samples": 205947,
+      "foa_peak_before_mix": 0.942493200302124
+    },
+    {
+      "event_id": 1,
+      "class": "Chirp_and_tweet",
+      "audio_path": "FSDKaggle2019.audio_train_curated/7cfccc1f.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/7cfccc1f.wav",
+      "start_time": 2.77,
+      "end_time": 7.35,
+      "gain": 1.24,
+      "relative_source_position_replica": [
+        -2.319999933242798,
+        0.0,
+        -2.430000066757202
+      ],
+      "source_position_pyroom": [
+        8.180000305175781,
+        8.069999694824219,
+        5.0
+      ],
+      "distance_from_listener": 3.3596577644348145,
+      "azimuth_deg_replica_listener": -43.673385874472245,
+      "foa_written_samples": 204183,
+      "foa_peak_before_mix": 0.06185483932495117
+    }
+  ],
+  "target_rendered_events": [
+    {
+      "event_id": 1,
+      "class": "Chirp_and_tweet",
+      "audio_path": "FSDKaggle2019.audio_train_curated/7cfccc1f.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/7cfccc1f.wav",
+      "start_time": 2.77,
+      "end_time": 7.35,
+      "gain": 1.24,
+      "relative_source_position_replica": [
+        -2.319999933242798,
+        0.0,
+        -2.430000066757202
+      ],
+      "source_position_pyroom": [
+        8.180000305175781,
+        8.069999694824219,
+        5.0
+      ],
+      "distance_from_listener": 3.3596577644348145,
+      "azimuth_deg_replica_listener": -43.673385874472245,
+      "foa_written_samples": 204183,
+      "foa_peak_before_mix": 0.06185483932495117
+    }
+  ]
+}
