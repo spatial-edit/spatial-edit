@@ -1,0 +1,427 @@
+{
+  "sample_id": "00009704",
+  "edit_type": "room_change",
+  "duration": 12.8,
+  "room": "huge",
+  "room_dims": {
+    "x": 100,
+    "y": 100,
+    "z": 100
+  },
+  "captions": [
+    "Shrink the room to a small space.",
+    "Scale the room down to small.",
+    "Make the environment more compact, switching to a small room."
+  ],
+  "original_scene": [
+    {
+      "event_id": 1,
+      "class": "cat meowing",
+      "audio_path": "pico_sliced/syn_2222_seg2.wav",
+      "audio_duration": 1.0,
+      "position": {
+        "x": 0.82,
+        "y": 0.0,
+        "z": 0.39
+      },
+      "start_time": 2.33,
+      "end_time": 3.33,
+      "gain": 1.04,
+      "domain": "audio"
+    },
+    {
+      "event_id": 0,
+      "class": "sneeze",
+      "audio_path": "pico_sliced/syn_679_seg1.wav",
+      "audio_duration": 2.06,
+      "position": {
+        "x": 1.45,
+        "y": 0.0,
+        "z": 4.43
+      },
+      "start_time": 2.73,
+      "end_time": 4.79,
+      "gain": 1.08,
+      "domain": "audio"
+    },
+    {
+      "event_id": 2,
+      "class": "Tap",
+      "audio_path": "FSDKaggle2019.audio_train_curated/6f94bb11.wav",
+      "audio_duration": 13.78,
+      "position": {
+        "x": 5.26,
+        "y": 0.0,
+        "z": -1.68
+      },
+      "start_time": 3.54,
+      "end_time": 12.75,
+      "gain": 1.19,
+      "domain": "audio"
+    }
+  ],
+  "target_scene": [
+    {
+      "event_id": 1,
+      "class": "cat meowing",
+      "audio_path": "pico_sliced/syn_2222_seg2.wav",
+      "audio_duration": 1.0,
+      "position": {
+        "x": 0.82,
+        "y": 0.0,
+        "z": 0.39
+      },
+      "start_time": 2.33,
+      "end_time": 3.33,
+      "gain": 1.04,
+      "domain": "audio"
+    },
+    {
+      "event_id": 0,
+      "class": "sneeze",
+      "audio_path": "pico_sliced/syn_679_seg1.wav",
+      "audio_duration": 2.06,
+      "position": {
+        "x": 1.45,
+        "y": 0.0,
+        "z": 4.43
+      },
+      "start_time": 2.73,
+      "end_time": 4.79,
+      "gain": 1.08,
+      "domain": "audio"
+    },
+    {
+      "event_id": 2,
+      "class": "Tap",
+      "audio_path": "FSDKaggle2019.audio_train_curated/6f94bb11.wav",
+      "audio_duration": 13.78,
+      "position": {
+        "x": 5.26,
+        "y": 0.0,
+        "z": -1.68
+      },
+      "start_time": 3.54,
+      "end_time": 12.75,
+      "gain": 1.19,
+      "domain": "audio"
+    }
+  ],
+  "edit_info": {
+    "type": "room_change",
+    "old_room": "huge",
+    "new_room": "small",
+    "old_dims": {
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "new_dims": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    }
+  },
+  "original_text": "cat meowing in behind on the right, nearby; sneeze in directly behind, a moderate distance away; Tap in directly to your right, a fair distance away",
+  "target_text": "cat meowing in behind on the right, nearby; sneeze in directly behind, a moderate distance away; Tap in directly to your right, a fair distance away",
+  "target_room": "small",
+  "target_room_dims": {
+    "x": 2,
+    "y": 2,
+    "z": 2
+  },
+  "renderer": "pyroomacoustics",
+  "outputs": [
+    "foa"
+  ],
+  "coordinate_mapping": {
+    "metadata": "+X right, +Y up, -Z front, +Z back",
+    "pyroom": "x right, y back, z up",
+    "metadata_room_dims": "x=length, y=height, z=width",
+    "pyroom_room_dim": "[length, width, height]",
+    "room_position": [
+      "listener_origin.x + metadata.x",
+      "listener_origin.y + metadata.z",
+      "listener_origin.z + metadata.y"
+    ]
+  },
+  "origin_room_dim": [
+    100.0,
+    100.0,
+    100.0
+  ],
+  "target_room_dim": [
+    2.0,
+    2.0,
+    2.0
+  ],
+  "origin_listener_origin_pyroom": [
+    50.0,
+    50.0,
+    50.0
+  ],
+  "target_listener_origin_pyroom": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "room_profile_policy": {
+    "large": "large_fixed",
+    "small": "small_stronger_reverb",
+    "medium": "medium_room_reverb",
+    "huge": "huge_open_outdoor"
+  },
+  "room_render_profiles": {
+    "large_fixed": {
+      "absorption": 0.6,
+      "max_order": 2,
+      "ir_seconds": 0.35,
+      "ir_trim_ms": 220.0,
+      "late_reverb_start_ms": 20.0,
+      "late_reverb_gain_db": -35.0
+    },
+    "small_stronger_reverb": {
+      "absorption": 0.08,
+      "max_order": 14,
+      "ir_seconds": 1.15,
+      "ir_trim_ms": 1050.0,
+      "late_reverb_start_ms": 8.0,
+      "late_reverb_gain_db": -3.0
+    },
+    "medium_room_reverb": {
+      "absorption": 0.32,
+      "max_order": 7,
+      "ir_seconds": 0.8,
+      "ir_trim_ms": 700.0,
+      "late_reverb_start_ms": 16.0,
+      "late_reverb_gain_db": -11.0
+    },
+    "huge_open_outdoor": {
+      "absorption": 1.0,
+      "max_order": 0,
+      "ir_seconds": 0.35,
+      "ir_trim_ms": 220.0,
+      "late_reverb_start_ms": 20.0,
+      "late_reverb_gain_db": -80.0
+    }
+  },
+  "origin_profile_name": "huge_open_outdoor",
+  "origin_profile": {
+    "absorption": 1.0,
+    "max_order": 0,
+    "ir_seconds": 0.35,
+    "ir_trim_ms": 220.0,
+    "late_reverb_start_ms": 20.0,
+    "late_reverb_gain_db": -80.0
+  },
+  "target_profile_name": "small_stronger_reverb",
+  "target_profile": {
+    "absorption": 0.08,
+    "max_order": 14,
+    "ir_seconds": 1.15,
+    "ir_trim_ms": 1050.0,
+    "late_reverb_start_ms": 8.0,
+    "late_reverb_gain_db": -3.0
+  },
+  "sound_speed": 343.0,
+  "foa_format": "ambiX-like ACN/SN3D order W,Y,Z,X",
+  "foa_method": "pyroom center RIR convolution with analytic direction encoding",
+  "foa_pair_peak_before_save": 1.6088358163833618,
+  "foa_save_scale": 0.5539725862998649,
+  "origin_rendered_events": [
+    {
+      "event_id": 1,
+      "class": "cat meowing",
+      "audio_path": "pico_sliced/syn_2222_seg2.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/pico_sliced/syn_2222_seg2.wav",
+      "start_time": 2.33,
+      "end_time": 3.33,
+      "gain": 1.04,
+      "relative_source_position_replica": [
+        0.8199999928474426,
+        0.0,
+        0.38999998569488525
+      ],
+      "original_relative_source_position_replica": [
+        0.8199999928474426,
+        0.0,
+        0.38999998569488525
+      ],
+      "source_position_pyroom": [
+        50.81999969482422,
+        50.38999938964844,
+        50.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 0.9080197811126709,
+      "source_position_original_distance": 0.9080197811126709,
+      "distance_from_listener": 0.9080197811126709,
+      "azimuth_deg_replica_listener": 115.4362157591145,
+      "foa_written_samples": 44298,
+      "foa_peak_before_mix": 0.18350644409656525
+    },
+    {
+      "event_id": 0,
+      "class": "sneeze",
+      "audio_path": "pico_sliced/syn_679_seg1.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/pico_sliced/syn_679_seg1.wav",
+      "start_time": 2.73,
+      "end_time": 4.79,
+      "gain": 1.08,
+      "relative_source_position_replica": [
+        1.4500000476837158,
+        0.0,
+        4.429999828338623
+      ],
+      "original_relative_source_position_replica": [
+        1.4500000476837158,
+        0.0,
+        4.429999828338623
+      ],
+      "source_position_pyroom": [
+        51.45000076293945,
+        54.43000030517578,
+        50.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 4.661265850067139,
+      "source_position_original_distance": 4.661265850067139,
+      "distance_from_listener": 4.661265850067139,
+      "azimuth_deg_replica_listener": 161.8760145060717,
+      "foa_written_samples": 91527,
+      "foa_peak_before_mix": 0.021812161430716515
+    },
+    {
+      "event_id": 2,
+      "class": "Tap",
+      "audio_path": "FSDKaggle2019.audio_train_curated/6f94bb11.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/6f94bb11.wav",
+      "start_time": 3.54,
+      "end_time": 12.75,
+      "gain": 1.19,
+      "relative_source_position_replica": [
+        5.260000228881836,
+        0.0,
+        -1.6799999475479126
+      ],
+      "original_relative_source_position_replica": [
+        5.260000228881836,
+        0.0,
+        -1.6799999475479126
+      ],
+      "source_position_pyroom": [
+        55.26000213623047,
+        48.31999969482422,
+        50.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 5.521775245666504,
+      "source_position_original_distance": 5.521775245666504,
+      "distance_from_listener": 5.521775245666504,
+      "azimuth_deg_replica_listener": 72.28695416334938,
+      "foa_written_samples": 406952,
+      "foa_peak_before_mix": 0.13226862251758575
+    }
+  ],
+  "target_rendered_events": [
+    {
+      "event_id": 1,
+      "class": "cat meowing",
+      "audio_path": "pico_sliced/syn_2222_seg2.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/pico_sliced/syn_2222_seg2.wav",
+      "start_time": 2.33,
+      "end_time": 3.33,
+      "gain": 1.04,
+      "relative_source_position_replica": [
+        0.8199999928474426,
+        0.0,
+        0.38999998569488525
+      ],
+      "original_relative_source_position_replica": [
+        0.8199999928474426,
+        0.0,
+        0.38999998569488525
+      ],
+      "source_position_pyroom": [
+        1.8199999332427979,
+        1.3899999856948853,
+        1.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 0.9080197811126709,
+      "source_position_original_distance": 0.9080197811126709,
+      "distance_from_listener": 0.9080197811126709,
+      "azimuth_deg_replica_listener": 115.4362157591145,
+      "foa_written_samples": 47887,
+      "foa_peak_before_mix": 0.7787226438522339
+    },
+    {
+      "event_id": 0,
+      "class": "sneeze",
+      "audio_path": "pico_sliced/syn_679_seg1.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/pico_sliced/syn_679_seg1.wav",
+      "start_time": 2.73,
+      "end_time": 4.79,
+      "gain": 1.08,
+      "relative_source_position_replica": [
+        0.2945529520511627,
+        0.0,
+        0.8999099731445312
+      ],
+      "original_relative_source_position_replica": [
+        1.4500000476837158,
+        0.0,
+        4.429999828338623
+      ],
+      "source_position_pyroom": [
+        1.2945529222488403,
+        1.8999099731445312,
+        1.0
+      ],
+      "source_position_adjusted_to_room": true,
+      "source_position_adjustment_scale": 0.20313996045642974,
+      "source_position_adjusted_distance": 0.9468893604595449,
+      "source_position_original_distance": 4.661265850067139,
+      "distance_from_listener": 0.946889340877533,
+      "azimuth_deg_replica_listener": 161.8760142068172,
+      "foa_written_samples": 94643,
+      "foa_peak_before_mix": 0.7915253043174744
+    },
+    {
+      "event_id": 2,
+      "class": "Tap",
+      "audio_path": "FSDKaggle2019.audio_train_curated/6f94bb11.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/6f94bb11.wav",
+      "start_time": 3.54,
+      "end_time": 12.75,
+      "gain": 1.19,
+      "relative_source_position_replica": [
+        0.8999099731445312,
+        0.0,
+        -0.287423700094223
+      ],
+      "original_relative_source_position_replica": [
+        5.260000228881836,
+        0.0,
+        -1.6799999475479126
+      ],
+      "source_position_pyroom": [
+        1.8999099731445312,
+        0.7125762701034546,
+        1.0
+      ],
+      "source_position_adjusted_to_room": true,
+      "source_position_adjustment_scale": 0.17108553790076883,
+      "source_position_adjusted_distance": 0.9446958880720038,
+      "source_position_original_distance": 5.521775245666504,
+      "distance_from_listener": 0.9446958899497986,
+      "azimuth_deg_replica_listener": 72.28695393707228,
+      "foa_written_samples": 408366,
+      "foa_peak_before_mix": 1.6088358163833618
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "sample_id": "00031229",
+  "edit_type": "multi_2op",
+  "operation_count": 2,
+  "edit_types": [
+    "volume_change",
+    "relocation",
+    "add_event"
+  ],
+  "duration": 8.2,
+  "room": "large",
+  "room_dims": {
+    "x": 21,
+    "y": 10,
+    "z": 21
+  },
+  "captions": [
+    [
+      "Make the cat meowing sound quieter.",
+      "Relocate the Burping and eructation from behind on the left to directly in behind.",
+      "Place applause sound in right, a short distance away"
+    ],
+    [
+      "Turn down the volume of the cat meowing.",
+      "Move the Burping and eructation away from behind on the left to directly in behind.",
+      "Place applause sound in right, a short distance away"
+    ],
+    [
+      "Reduce the cat meowing.",
+      "Move the Burping and eructation so it is directly in behind.",
+      "Place applause sound in right, a short distance away"
+    ]
+  ],
+  "original_scene": [
+    {
+      "event_id": 3,
+      "class": "Tap",
+      "audio_path": "FSDKaggle2019.audio_train_curated/731bb609.wav",
+      "audio_duration": 10.87,
+      "position": {
+        "x": -2.74,
+        "y": 0.0,
+        "z": -3.5
+      },
+      "start_time": 0.35,
+      "end_time": 8.15,
+      "gain": 0.85,
+      "domain": "audio"
+    },
+    {
+      "event_id": 0,
+      "class": "Marimba_and_xylophone",
+      "audio_path": "FSDKaggle2019.audio_train_curated/c0dce5bf.wav",
+      "audio_duration": 1.49,
+      "position": {
+        "x": 4.62,
+        "y": 0.0,
+        "z": 2.93
+      },
+      "start_time": 0.78,
+      "end_time": 2.27,
+      "gain": 0.7,
+      "domain": "audio"
+    },
+    {
+      "event_id": 2,
+      "class": "cat meowing",
+      "audio_path": "pico_sliced/syn_3523_seg0.wav",
+      "audio_duration": 1.01,
+      "position": {
+        "x": -2.23,
+        "y": 0.0,
+        "z": -3.38
+      },
+      "start_time": 1.88,
+      "end_time": 2.89,
+      "gain": 1.03,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Burping_and_eructation",
+      "audio_path": "FSDKaggle2019.audio_train_curated/60dcacfc.wav",
+      "audio_duration": 4.31,
+      "position": {
+        "x": -0.21,
+        "y": 0.0,
+        "z": -1.62
+      },
+      "start_time": 2.36,
+      "end_time": 6.67,
+      "gain": 0.83,
+      "domain": "audio"
+    }
+  ],
+  "target_scene": [
+    {
+      "event_id": 3,
+      "class": "Tap",
+      "audio_path": "FSDKaggle2019.audio_train_curated/731bb609.wav",
+      "audio_duration": 10.87,
+      "position": {
+        "x": -2.74,
+        "y": 0.0,
+        "z": -3.5
+      },
+      "start_time": 0.35,
+      "end_time": 8.15,
+      "gain": 0.85,
+      "domain": "audio"
+    },
+    {
+      "event_id": 0,
+      "class": "Marimba_and_xylophone",
+      "audio_path": "FSDKaggle2019.audio_train_curated/c0dce5bf.wav",
+      "audio_duration": 1.49,
+      "position": {
+        "x": 4.62,
+        "y": 0.0,
+        "z": 2.93
+      },
+      "start_time": 0.78,
+      "end_time": 2.27,
+      "gain": 0.7,
+      "domain": "audio"
+    },
+    {
+      "event_id": 2,
+      "class": "cat meowing",
+      "audio_path": "pico_sliced/syn_3523_seg0.wav",
+      "audio_duration": 1.01,
+      "position": {
+        "x": -2.23,
+        "y": 0.0,
+        "z": -3.38
+      },
+      "start_time": 1.88,
+      "end_time": 2.89,
+      "gain": 0.52,
+      "domain": "audio"
+    },
+    {
+      "event_id": 1,
+      "class": "Burping_and_eructation",
+      "audio_path": "FSDKaggle2019.audio_train_curated/60dcacfc.wav",
+      "audio_duration": 4.31,
+      "position": {
+        "x": -5.18,
+        "y": -0.11,
+        "z": 6.56
+      },
+      "start_time": 2.36,
+      "end_time": 6.67,
+      "gain": 0.83,
+      "domain": "audio"
+    }
+  ],
+  "edit_info": [
+    {
+      "type": "volume_change",
+      "event": {
+        "event_id": 2,
+        "class": "cat meowing",
+        "audio_path": "pico_sliced/syn_3523_seg0.wav",
+        "audio_duration": 1.01,
+        "position": {
+          "x": -2.23,
+          "y": 0.0,
+          "z": -3.38
+        },
+        "start_time": 1.88,
+        "end_time": 2.89,
+        "gain": 0.52,
+        "domain": "audio"
+      },
+      "old_gain": 1.03,
+      "new_gain": 0.52,
+      "direction": "down"
+    },
+    {
+      "type": "relocation",
+      "event": {
+        "event_id": 1,
+        "class": "Burping_and_eructation",
+        "audio_path": "FSDKaggle2019.audio_train_curated/60dcacfc.wav",
+        "audio_duration": 4.31,
+        "position": {
+          "x": -5.18,
+          "y": -0.11,
+          "z": 6.56
+        },
+        "start_time": 2.36,
+        "end_time": 6.67,
+        "gain": 0.83,
+        "domain": "audio"
+      },
+      "old_position": {
+        "x": -0.21,
+        "y": 0.0,
+        "z": -1.62
+      },
+      "new_position": {
+        "x": -5.18,
+        "y": -0.11,
+        "z": 6.56
+      }
+    }
+  ],
+  "original_text": "Tap in ahead on the left, a moderate distance away; Marimba and xylophone in behind on the right, a fair distance away; cat meowing in ahead on the left, a moderate distance away; Burping and eructation in directly in front, a short distance away",
+  "target_text": "Tap in ahead on the left, a moderate distance away; Marimba and xylophone in behind on the right, a fair distance away; cat meowing in ahead on the left, a moderate distance away; Burping and eructation in behind on the left, a fair distance away",
+  "multi_sample_key": "00031229",
+  "source_metadata_jsonl": "/mnt/bn/sa-ag-data/leike/spatial_edit/triplet/metadata/audio_multi/multi_2op.jsonl",
+  "source_metadata_row_index": 31230,
+  "renderer": "pyroomacoustics",
+  "outputs": [
+    "foa"
+  ],
+  "multi_audio": {
+    "origin": "/mnt/bn/sa-ag-data/leike/spatial_edit/triplet_multi/multi_2op/00031229/origin/foa.wav",
+    "target": "/mnt/bn/sa-ag-data/leike/spatial_edit/triplet_multi/multi_2op/00031229/target/foa.wav"
+  },
+  "coordinate_mapping": {
+    "metadata": "+X right, +Y up, -Z front, +Z back",
+    "pyroom": "x right, y back, z up",
+    "metadata_room_dims": "x=length, y=height, z=width",
+    "pyroom_room_dim": "[length, width, height]",
+    "room_position": [
+      "listener_origin.x + metadata.x",
+      "listener_origin.y + metadata.z",
+      "listener_origin.z + metadata.y"
+    ]
+  },
+  "render_config": {
+    "origin_room": "large",
+    "target_room": "large",
+    "origin_room_dim": [
+      21.0,
+      21.0,
+      10.0
+    ],
+    "target_room_dim": [
+      21.0,
+      21.0,
+      10.0
+    ],
+    "origin_listener_origin_pyroom": [
+      10.5,
+      10.5,
+      5.0
+    ],
+    "target_listener_origin_pyroom": [
+      10.5,
+      10.5,
+      5.0
+    ],
+    "origin_profile_name": "global_cli",
+    "target_profile_name": "global_cli",
+    "origin_profile": {
+      "absorption": 0.8,
+      "max_order": 2,
+      "ir_seconds": 0.35,
+      "ir_trim_ms": 220.0,
+      "late_reverb_start_ms": 20.0,
+      "late_reverb_gain_db": -35.0
+    },
+    "target_profile": {
+      "absorption": 0.8,
+      "max_order": 2,
+      "ir_seconds": 0.35,
+      "ir_trim_ms": 220.0,
+      "late_reverb_start_ms": 20.0,
+      "late_reverb_gain_db": -35.0
+    },
+    "room_profile_policy": {
+      "large": "large_fixed",
+      "small": "small_stronger_reverb",
+      "medium": "medium_room_reverb",
+      "huge": "huge_open_outdoor"
+    },
+    "room_render_profiles": {
+      "large_fixed": {
+        "absorption": 0.6,
+        "max_order": 2,
+        "ir_seconds": 0.35,
+        "ir_trim_ms": 220.0,
+        "late_reverb_start_ms": 20.0,
+        "late_reverb_gain_db": -35.0
+      },
+      "small_stronger_reverb": {
+        "absorption": 0.08,
+        "max_order": 14,
+        "ir_seconds": 1.15,
+        "ir_trim_ms": 1050.0,
+        "late_reverb_start_ms": 8.0,
+        "late_reverb_gain_db": -3.0
+      },
+      "medium_room_reverb": {
+        "absorption": 0.32,
+        "max_order": 7,
+        "ir_seconds": 0.8,
+        "ir_trim_ms": 700.0,
+        "late_reverb_start_ms": 16.0,
+        "late_reverb_gain_db": -11.0
+      },
+      "huge_open_outdoor": {
+        "absorption": 1.0,
+        "max_order": 0,
+        "ir_seconds": 0.35,
+        "ir_trim_ms": 220.0,
+        "late_reverb_start_ms": 20.0,
+        "late_reverb_gain_db": -80.0
+      }
+    },
+    "sound_speed": 343.0,
+    "motion_step_seconds": 0.05,
+    "active_target_motion_events": {},
+    "active_target_gain_envelopes": {}
+  },
+  "foa_format": "ambiX-like ACN/SN3D order W,Y,Z,X",
+  "foa_method": "pyroom center RIR convolution with analytic direction encoding",
+  "foa_pair_peak_before_save": 0.5824891924858093,
+  "foa_save_scale": 1.5300729174566758,
+  "origin_rendered_events": [
+    {
+      "event_id": 3,
+      "class": "Tap",
+      "audio_path": "FSDKaggle2019.audio_train_curated/731bb609.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/731bb609.wav",
+      "start_time": 0.35,
+      "end_time": 8.15,
+      "gain": 0.85,
+      "gain_envelope": null,
+      "is_motion_event": false,
+      "motion_type": null,
+      "motion_op_index": null,
+      "relative_source_position_replica": [
+        -2.740000009536743,
+        0.0,
+        -3.5
+      ],
+      "target_scene_position_replica": [
+        -2.740000009536743,
+        0.0,
+        -3.5
+      ],
+      "distance_from_listener": 4.444952011108398,
+      "azimuth_deg_replica_listener": -38.055869585802576,
+      "foa_written_samples": 188400,
+      "foa_peak_before_mix": 0.09209498763084412,
+      "source_position_pyroom": [
+        7.760000228881836,
+        7.0,
+        5.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 4.444952011108398
+    },
+    {
+      "event_id": 0,
+      "class": "Marimba_and_xylophone",
+      "audio_path": "FSDKaggle2019.audio_train_curated/c0dce5bf.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/c0dce5bf.wav",
+      "start_time": 0.78,
+      "end_time": 2.27,
+      "gain": 0.7,
+      "gain_envelope": null,
+      "is_motion_event": false,
+      "motion_type": null,
+      "motion_op_index": null,
+      "relative_source_position_replica": [
+        4.619999885559082,
+        0.0,
+        2.930000066757202
+      ],
+      "target_scene_position_replica": [
+        4.619999885559082,
+        0.0,
+        2.930000066757202
+      ],
+      "distance_from_listener": 5.470767498016357,
+      "azimuth_deg_replica_listener": 122.38283615952068,
+      "foa_written_samples": 39110,
+      "foa_peak_before_mix": 0.09842873364686966,
+      "source_position_pyroom": [
+        15.119999885559082,
+        13.430000305175781,
+        5.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 5.470767498016357
+    },
+    {
+      "event_id": 2,
+      "class": "cat meowing",
+      "audio_path": "pico_sliced/syn_3523_seg0.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/pico_sliced/syn_3523_seg0.wav",
+      "start_time": 1.88,
+      "end_time": 2.89,
+      "gain": 1.03,
+      "gain_envelope": null,
+      "is_motion_event": false,
+      "motion_type": null,
+      "motion_op_index": null,
+      "relative_source_position_replica": [
+        -2.2300000190734863,
+        0.0,
+        -3.380000114440918
+      ],
+      "target_scene_position_replica": [
+        -2.2300000190734863,
+        0.0,
+        -3.380000114440918
+      ],
+      "distance_from_listener": 4.049357891082764,
+      "azimuth_deg_replica_listener": -33.415363172221596,
+      "foa_written_samples": 27501,
+      "foa_peak_before_mix": 0.029877308756113052,
+      "source_position_pyroom": [
+        8.270000457763672,
+        7.119999885559082,
+        5.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 4.049357891082764
+    },
+    {
+      "event_id": 1,
+      "class": "Burping_and_eructation",
+      "audio_path": "FSDKaggle2019.audio_train_curated/60dcacfc.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/60dcacfc.wav",
+      "start_time": 2.36,
+      "end_time": 6.67,
+      "gain": 0.83,
+      "gain_envelope": null,
+      "is_motion_event": false,
+      "motion_type": null,
+      "motion_op_index": null,
+      "relative_source_position_replica": [
+        -0.20999999344348907,
+        0.0,
+        -1.6200000047683716
+      ],
+      "target_scene_position_replica": [
+        -0.20999999344348907,
+        0.0,
+        -1.6200000047683716
+      ],
+      "distance_from_listener": 1.6335543394088745,
+      "azimuth_deg_replica_listener": -7.386042901710049,
+      "foa_written_samples": 106574,
+      "foa_peak_before_mix": 0.5822381377220154,
+      "source_position_pyroom": [
+        10.289999961853027,
+        8.880000114440918,
+        5.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 1.6335543394088745
+    }
+  ],
+  "target_rendered_events": [
+    {
+      "event_id": 3,
+      "class": "Tap",
+      "audio_path": "FSDKaggle2019.audio_train_curated/731bb609.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/731bb609.wav",
+      "start_time": 0.35,
+      "end_time": 8.15,
+      "gain": 0.85,
+      "gain_envelope": null,
+      "is_motion_event": false,
+      "motion_type": null,
+      "motion_op_index": null,
+      "relative_source_position_replica": [
+        -2.740000009536743,
+        0.0,
+        -3.5
+      ],
+      "target_scene_position_replica": [
+        -2.740000009536743,
+        0.0,
+        -3.5
+      ],
+      "distance_from_listener": 4.444952011108398,
+      "azimuth_deg_replica_listener": -38.055869585802576,
+      "foa_written_samples": 188400,
+      "foa_peak_before_mix": 0.09209498763084412,
+      "source_position_pyroom": [
+        7.760000228881836,
+        7.0,
+        5.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 4.444952011108398
+    },
+    {
+      "event_id": 0,
+      "class": "Marimba_and_xylophone",
+      "audio_path": "FSDKaggle2019.audio_train_curated/c0dce5bf.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/c0dce5bf.wav",
+      "start_time": 0.78,
+      "end_time": 2.27,
+      "gain": 0.7,
+      "gain_envelope": null,
+      "is_motion_event": false,
+      "motion_type": null,
+      "motion_op_index": null,
+      "relative_source_position_replica": [
+        4.619999885559082,
+        0.0,
+        2.930000066757202
+      ],
+      "target_scene_position_replica": [
+        4.619999885559082,
+        0.0,
+        2.930000066757202
+      ],
+      "distance_from_listener": 5.470767498016357,
+      "azimuth_deg_replica_listener": 122.38283615952068,
+      "foa_written_samples": 39110,
+      "foa_peak_before_mix": 0.09842873364686966,
+      "source_position_pyroom": [
+        15.119999885559082,
+        13.430000305175781,
+        5.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 5.470767498016357
+    },
+    {
+      "event_id": 2,
+      "class": "cat meowing",
+      "audio_path": "pico_sliced/syn_3523_seg0.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/pico_sliced/syn_3523_seg0.wav",
+      "start_time": 1.88,
+      "end_time": 2.89,
+      "gain": 0.52,
+      "gain_envelope": null,
+      "is_motion_event": false,
+      "motion_type": null,
+      "motion_op_index": null,
+      "relative_source_position_replica": [
+        -2.2300000190734863,
+        0.0,
+        -3.380000114440918
+      ],
+      "target_scene_position_replica": [
+        -2.2300000190734863,
+        0.0,
+        -3.380000114440918
+      ],
+      "distance_from_listener": 4.049357891082764,
+      "azimuth_deg_replica_listener": -33.415363172221596,
+      "foa_written_samples": 27501,
+      "foa_peak_before_mix": 0.015083689242601395,
+      "source_position_pyroom": [
+        8.270000457763672,
+        7.119999885559082,
+        5.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 4.049357891082764
+    },
+    {
+      "event_id": 1,
+      "class": "Burping_and_eructation",
+      "audio_path": "FSDKaggle2019.audio_train_curated/60dcacfc.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/60dcacfc.wav",
+      "start_time": 2.36,
+      "end_time": 6.67,
+      "gain": 0.83,
+      "gain_envelope": null,
+      "is_motion_event": false,
+      "motion_type": null,
+      "motion_op_index": null,
+      "relative_source_position_replica": [
+        -5.179999828338623,
+        -0.10999999940395355,
+        6.559999942779541
+      ],
+      "target_scene_position_replica": [
+        -5.179999828338623,
+        -0.10999999940395355,
+        6.559999942779541
+      ],
+      "distance_from_listener": 8.359312057495117,
+      "azimuth_deg_replica_listener": -141.70417417105313,
+      "foa_written_samples": 106939,
+      "foa_peak_before_mix": 0.08587221056222916,
+      "source_position_pyroom": [
+        5.320000171661377,
+        17.059999465942383,
+        4.889999866485596
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 8.359312057495117
+    }
+  ],
+  "captions_original": [
+    "First make the cat meowing sound quieter, then relocate the Burping and eructation from directly in front over to behind on the left.",
+    "Turn down the volume of the cat meowing, and then move the Burping and eructation away from directly in front and put it behind on the left.",
+    "Reduce the cat meowing; then move the Burping and eructation so it is behind on the left."
+  ],
+  "caption_step_count": 2,
+  "caption_step_splitter": "rule_based_v1"
+}

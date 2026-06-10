@@ -41,7 +41,7 @@ export const SECTIONS = [
   {
     id: "add",
     title: "Add",
-    summary: "Insert a target sound while preserving the rest of the scene.",
+    summary: "Insert a new sound while preserving the rest of the scene.",
     samples: ["00001948", "00002084", "00005700", "00006080"],
   },
   {
@@ -53,31 +53,43 @@ export const SECTIONS = [
   {
     id: "extract",
     title: "Extract",
-    summary: "Keep the requested source and suppress unrelated events.",
+    summary: "Keep the requested source and remove unrelated events.",
     samples: ["00005073", "00009100", "00014169", "00026159"],
   },
   {
     id: "angle_change",
     title: "Angle Change",
-    summary: "Move a sound source to a new azimuth while keeping the content stable.",
+    summary: "Change the angular position of a specified sound event.",
     samples: ["00003552", "00004418", "00004656", "00006354"],
-  },
-  {
-    id: "angle_motion",
-    title: "Angle Motion",
-    summary: "Edit source motion along the horizontal angle dimension.",
-    samples: ["00013774", "00015392", "00021964", "00028953"],
   },
   {
     id: "distance_change",
     title: "Distance Change",
-    summary: "Change perceived source distance without changing the event identity.",
+    summary: "Change the distance position of a specified sound event.",
     samples: ["00000144", "00000964", "00003315", "00003842"],
+  },
+  {
+    id: "room_change",
+    title: "Room Change",
+    summary: "Transfer the acoustic room character for the edited sound field.",
+    samples: ["00009704", "00015514", "00016354"],
+  },
+  {
+    id: "angle_motion",
+    title: "Angle Motion",
+    summary: "Move a specified sound event dynamically.",
+    samples: ["00013774", "00015392", "00021964", "00028953"],
   },
   {
     id: "distance_motion",
     title: "Distance Motion",
-    summary: "Edit motion toward or away from the listener.",
+    summary: "Edit motion toward or away from the listener dynamically.",
     samples: ["00000360", "00006987", "00009671"],
+  },
+  {
+    id: "multi_task",
+    title: "Multi task",
+    summary: "Perform multiple tasks at once.",
+    samples: ["00034713op3", "00031229op3", "00020065", "00009244op4", "00005344"],
   },
 ];

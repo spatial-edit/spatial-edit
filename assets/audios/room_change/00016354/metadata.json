@@ -1,0 +1,333 @@
+{
+  "sample_id": "00016354",
+  "edit_type": "room_change",
+  "duration": 9.7,
+  "room": "large",
+  "room_dims": {
+    "x": 21,
+    "y": 10,
+    "z": 21
+  },
+  "captions": [
+    "Shrink the acoustic space to medium.",
+    "Tighten the space to a medium room.",
+    "Make the environment more compact, switching to a medium room."
+  ],
+  "original_scene": [
+    {
+      "event_id": 1,
+      "class": "Bass_guitar",
+      "audio_path": "FSDKaggle2019.audio_train_curated/1ea3b0ef.wav",
+      "audio_duration": 2.29,
+      "position": {
+        "x": 0.85,
+        "y": 0.0,
+        "z": -8.17
+      },
+      "start_time": 0.29,
+      "end_time": 2.58,
+      "gain": 1.0,
+      "domain": "audio"
+    },
+    {
+      "event_id": 0,
+      "class": "Church_bell",
+      "audio_path": "FSDKaggle2019.audio_train_curated/1f6fc8d3.wav",
+      "audio_duration": 16.34,
+      "position": {
+        "x": 0.85,
+        "y": 0.0,
+        "z": 0.5
+      },
+      "start_time": 4.47,
+      "end_time": 9.65,
+      "gain": 1.0,
+      "domain": "audio"
+    }
+  ],
+  "target_scene": [
+    {
+      "event_id": 1,
+      "class": "Bass_guitar",
+      "audio_path": "FSDKaggle2019.audio_train_curated/1ea3b0ef.wav",
+      "audio_duration": 2.29,
+      "position": {
+        "x": 0.85,
+        "y": 0.0,
+        "z": -8.17
+      },
+      "start_time": 0.29,
+      "end_time": 2.58,
+      "gain": 1.0,
+      "domain": "audio"
+    },
+    {
+      "event_id": 0,
+      "class": "Church_bell",
+      "audio_path": "FSDKaggle2019.audio_train_curated/1f6fc8d3.wav",
+      "audio_duration": 16.34,
+      "position": {
+        "x": 0.85,
+        "y": 0.0,
+        "z": 0.5
+      },
+      "start_time": 4.47,
+      "end_time": 9.65,
+      "gain": 1.0,
+      "domain": "audio"
+    }
+  ],
+  "edit_info": {
+    "type": "room_change",
+    "old_room": "large",
+    "new_room": "medium",
+    "old_dims": {
+      "x": 21,
+      "y": 10,
+      "z": 21
+    },
+    "new_dims": {
+      "x": 6,
+      "y": 4,
+      "z": 6
+    }
+  },
+  "original_text": "Bass guitar in directly in front, a fair distance away; Church bell in behind on the right, nearby",
+  "target_text": "Bass guitar in directly in front, a fair distance away; Church bell in behind on the right, nearby",
+  "target_room": "medium",
+  "target_room_dims": {
+    "x": 6,
+    "y": 4,
+    "z": 6
+  },
+  "renderer": "pyroomacoustics",
+  "outputs": [
+    "foa"
+  ],
+  "coordinate_mapping": {
+    "metadata": "+X right, +Y up, -Z front, +Z back",
+    "pyroom": "x right, y back, z up",
+    "metadata_room_dims": "x=length, y=height, z=width",
+    "pyroom_room_dim": "[length, width, height]",
+    "room_position": [
+      "listener_origin.x + metadata.x",
+      "listener_origin.y + metadata.z",
+      "listener_origin.z + metadata.y"
+    ]
+  },
+  "origin_room_dim": [
+    21.0,
+    21.0,
+    10.0
+  ],
+  "target_room_dim": [
+    6.0,
+    6.0,
+    4.0
+  ],
+  "origin_listener_origin_pyroom": [
+    10.5,
+    10.5,
+    5.0
+  ],
+  "target_listener_origin_pyroom": [
+    3.0,
+    3.0,
+    2.0
+  ],
+  "room_profile_policy": {
+    "large": "large_fixed",
+    "small": "small_stronger_reverb",
+    "medium": "medium_room_reverb",
+    "huge": "huge_open_outdoor"
+  },
+  "room_render_profiles": {
+    "large_fixed": {
+      "absorption": 0.6,
+      "max_order": 2,
+      "ir_seconds": 0.35,
+      "ir_trim_ms": 220.0,
+      "late_reverb_start_ms": 20.0,
+      "late_reverb_gain_db": -35.0
+    },
+    "small_stronger_reverb": {
+      "absorption": 0.08,
+      "max_order": 14,
+      "ir_seconds": 1.15,
+      "ir_trim_ms": 1050.0,
+      "late_reverb_start_ms": 8.0,
+      "late_reverb_gain_db": -3.0
+    },
+    "medium_room_reverb": {
+      "absorption": 0.32,
+      "max_order": 7,
+      "ir_seconds": 0.8,
+      "ir_trim_ms": 700.0,
+      "late_reverb_start_ms": 16.0,
+      "late_reverb_gain_db": -11.0
+    },
+    "huge_open_outdoor": {
+      "absorption": 1.0,
+      "max_order": 0,
+      "ir_seconds": 0.35,
+      "ir_trim_ms": 220.0,
+      "late_reverb_start_ms": 20.0,
+      "late_reverb_gain_db": -80.0
+    }
+  },
+  "origin_profile_name": "large_fixed",
+  "origin_profile": {
+    "absorption": 0.6,
+    "max_order": 2,
+    "ir_seconds": 0.35,
+    "ir_trim_ms": 220.0,
+    "late_reverb_start_ms": 20.0,
+    "late_reverb_gain_db": -35.0
+  },
+  "target_profile_name": "medium_room_reverb",
+  "target_profile": {
+    "absorption": 0.32,
+    "max_order": 7,
+    "ir_seconds": 0.8,
+    "ir_trim_ms": 700.0,
+    "late_reverb_start_ms": 16.0,
+    "late_reverb_gain_db": -11.0
+  },
+  "sound_speed": 343.0,
+  "foa_format": "ambiX-like ACN/SN3D order W,Y,Z,X",
+  "foa_method": "pyroom center RIR convolution with analytic direction encoding",
+  "foa_pair_peak_before_save": 0.6366513967514038,
+  "foa_save_scale": 1.3999041589816168,
+  "origin_rendered_events": [
+    {
+      "event_id": 1,
+      "class": "Bass_guitar",
+      "audio_path": "FSDKaggle2019.audio_train_curated/1ea3b0ef.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/1ea3b0ef.wav",
+      "start_time": 0.29,
+      "end_time": 2.58,
+      "gain": 1.0,
+      "relative_source_position_replica": [
+        0.8500000238418579,
+        0.0,
+        -8.170000076293945
+      ],
+      "original_relative_source_position_replica": [
+        0.8500000238418579,
+        0.0,
+        -8.170000076293945
+      ],
+      "source_position_pyroom": [
+        11.350000381469727,
+        2.3299999237060547,
+        5.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 8.21409797668457,
+      "source_position_original_distance": 8.21409797668457,
+      "distance_from_listener": 8.21409797668457,
+      "azimuth_deg_replica_listener": 5.939636331085769,
+      "foa_written_samples": 107522,
+      "foa_peak_before_mix": 0.21822088956832886
+    },
+    {
+      "event_id": 0,
+      "class": "Church_bell",
+      "audio_path": "FSDKaggle2019.audio_train_curated/1f6fc8d3.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/1f6fc8d3.wav",
+      "start_time": 4.47,
+      "end_time": 9.65,
+      "gain": 1.0,
+      "relative_source_position_replica": [
+        0.8500000238418579,
+        0.0,
+        0.5
+      ],
+      "original_relative_source_position_replica": [
+        0.8500000238418579,
+        0.0,
+        0.5
+      ],
+      "source_position_pyroom": [
+        11.350000381469727,
+        11.0,
+        5.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 0.9861541390419006,
+      "source_position_original_distance": 0.9861541390419006,
+      "distance_from_listener": 0.9861541390419006,
+      "azimuth_deg_replica_listener": 120.46554421712682,
+      "foa_written_samples": 230643,
+      "foa_peak_before_mix": 0.2637004256248474
+    }
+  ],
+  "target_rendered_events": [
+    {
+      "event_id": 1,
+      "class": "Bass_guitar",
+      "audio_path": "FSDKaggle2019.audio_train_curated/1ea3b0ef.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/1ea3b0ef.wav",
+      "start_time": 0.29,
+      "end_time": 2.58,
+      "gain": 1.0,
+      "relative_source_position_replica": [
+        0.2808964252471924,
+        0.0,
+        -2.6999101638793945
+      ],
+      "original_relative_source_position_replica": [
+        0.8500000238418579,
+        0.0,
+        -8.170000076293945
+      ],
+      "source_position_pyroom": [
+        3.2808964252471924,
+        0.30008983612060547,
+        2.0
+      ],
+      "source_position_adjusted_to_room": true,
+      "source_position_adjustment_scale": 0.33046635766032445,
+      "source_position_adjusted_distance": 2.714483039819991,
+      "source_position_original_distance": 8.21409797668457,
+      "distance_from_listener": 2.7144830226898193,
+      "azimuth_deg_replica_listener": 5.939636618969647,
+      "foa_written_samples": 106818,
+      "foa_peak_before_mix": 0.6366513967514038
+    },
+    {
+      "event_id": 0,
+      "class": "Church_bell",
+      "audio_path": "FSDKaggle2019.audio_train_curated/1f6fc8d3.wav",
+      "resolved_audio_path": "/mnt/bn/sa-ag-data/leike/spatial_edit/dataset/fsdkaggle2019/FSDKaggle2019.audio_train_curated/1f6fc8d3.wav",
+      "start_time": 4.47,
+      "end_time": 9.65,
+      "gain": 1.0,
+      "relative_source_position_replica": [
+        0.8500000238418579,
+        0.0,
+        0.5
+      ],
+      "original_relative_source_position_replica": [
+        0.8500000238418579,
+        0.0,
+        0.5
+      ],
+      "source_position_pyroom": [
+        3.8499999046325684,
+        3.5,
+        2.0
+      ],
+      "source_position_adjusted_to_room": false,
+      "source_position_adjustment_scale": 1.0,
+      "source_position_adjusted_distance": 0.9861541390419006,
+      "source_position_original_distance": 0.9861541390419006,
+      "distance_from_listener": 0.9861541390419006,
+      "azimuth_deg_replica_listener": 120.46554421712682,
+      "foa_written_samples": 230643,
+      "foa_peak_before_mix": 0.25245827436447144
+    }
+  ]
+}
