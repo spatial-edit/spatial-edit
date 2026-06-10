@@ -222,7 +222,8 @@ h1 {
 }
 
 .audio-cell {
-  padding: 14px 14px 16px;
+  position: relative;
+  padding: 14px 14px 66px;
   text-align: center;
   vertical-align: middle;
 }
@@ -231,16 +232,21 @@ h1 {
   display: block;
   width: 100%;
   min-width: 200px;
-  margin: 0 auto 8px;
+  margin: 0 auto;
   border: 1px solid var(--line);
   border-radius: 6px;
   background: #111827;
 }
 
 .audio-cell audio {
-  width: 100%;
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  display: block;
+  width: calc(100% - 28px);
   min-width: 200px;
   height: 36px;
+  transform: translateX(-50%);
 }
 
 
