@@ -198,6 +198,16 @@ h1 {
   vertical-align: middle;
 }
 
+.spectrogram-img {
+  display: block;
+  width: 100%;
+  min-width: 140px;
+  margin: 0 auto 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #111827;
+}
+
 .audio-cell audio {
   width: 100%;
   min-width: 140px;

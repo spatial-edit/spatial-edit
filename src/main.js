@@ -1,5 +1,6 @@
 import { createAudioBufferFromWav } from "./audio-utils.js";
-import { SECTIONS, METHODS, getAudioPath, getMetadataPath } from "./demo-data.js";
+import { getCaption } from "./captions.js";
+import { SECTIONS, METHODS, getAudioPath, getSpectrogramPath } from "./demo-data.js";
 
 // FOA rendering: offline render 4ch FOA to stereo WAV blob
 const FOA_FRONT_MATRIX = new Float32Array([
@@ -110,9 +111,24 @@ function pauseOthers(except) {
   });
 }
 
-function createFoaPlayer(path) {
+function createSpectrogramImage(path, label) {
+  const img = document.createElement("img");
+  img.className = "spectrogram-img";
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.src = path;
+  img.alt = label;
+  img.onerror = () => {
+    img.remove();
+  };
+  return img;
+}
+
+function createFoaPlayer(path, spectrogramPath, label) {
   const cell = document.createElement("td");
   cell.className = "audio-cell";
+
+  cell.appendChild(createSpectrogramImage(spectrogramPath, label));
 
   const audio = document.createElement("audio");
   audio.controls = true;
@@ -152,9 +168,10 @@ function createFoaPlayer(path) {
   return cell;
 }
 
-function createStereoPlayer(path) {
+function createStereoPlayer(path, spectrogramPath, label) {
   const cell = document.createElement("td");
   cell.className = "audio-cell";
+  cell.appendChild(createSpectrogramImage(spectrogramPath, label));
   const audio = document.createElement("audio");
   audio.controls = true;
   audio.preload = "none";
@@ -164,17 +181,6 @@ function createStereoPlayer(path) {
   });
   cell.appendChild(audio);
   return cell;
-}
-
-async function loadCaption(sectionId, sampleId) {
-  try {
-    const res = await fetch(getMetadataPath(sectionId, sampleId));
-    if (!res.ok) return null;
-    const meta = await res.json();
-    return meta.captions?.[0] || null;
-  } catch {
-    return null;
-  }
 }
 
 function renderNav() {
@@ -242,21 +248,21 @@ function renderSections() {
       captionCell.textContent = sampleId;
       row.appendChild(captionCell);
 
-      // Load caption asynchronously
-      loadCaption(section.id, sampleId).then((caption) => {
-        if (caption) {
-          captionCell.textContent = caption;
-          captionCell.title = caption;
-        }
-      });
+      const caption = getCaption(section.id, sampleId);
+      if (caption) {
+        captionCell.textContent = caption;
+        captionCell.title = caption;
+      }
 
       // Audio cells
       METHODS.forEach((method) => {
         const path = getAudioPath(section.id, sampleId, method.file);
+        const spectrogramPath = getSpectrogramPath(section.id, sampleId, method.file);
+        const spectrogramLabel = `${section.title} ${sampleId} ${method.label} spectrogram`;
         if (method.kind === "foa") {
-          row.appendChild(createFoaPlayer(path));
+          row.appendChild(createFoaPlayer(path, spectrogramPath, spectrogramLabel));
         } else {
-          row.appendChild(createStereoPlayer(path));
+          row.appendChild(createStereoPlayer(path, spectrogramPath, spectrogramLabel));
         }
       });
 

@@ -19,7 +19,7 @@
  *
  * File structure expected:
  *    assets/audios/{section.id}/{sampleId}/{method.file}
- *    assets/audios/{section.id}/{sampleId}/metadata.json  (optional, for captions)
+ *    Captions are defined in src/captions.js.
  */
 
 // Root path to audio assets (relative to index.html)
@@ -42,7 +42,7 @@ export const SECTIONS = [
     id: "add",
     title: "Add",
     summary: "Insert a new sound while preserving the rest of the scene.",
-    samples: ["00001948", "00002084", "00005700", "00006080"],
+    samples: ["00001948", "00005700", "00006080"],
   },
   {
     id: "remove",
@@ -60,7 +60,7 @@ export const SECTIONS = [
     id: "angle_change",
     title: "Angle Change",
     summary: "Change the angular position of a specified sound event.",
-    samples: ["00003552", "00004418", "00004656", "00006354"],
+    samples: ["00003552", "00004656", "00006354"],
   },
   {
     id: "distance_change",

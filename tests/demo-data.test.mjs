@@ -1,41 +1,53 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { DEMO_SECTIONS, METHOD_ORDER } from "../src/demo-data.js";
+import { AUDIO_ROOT, METHODS, SECTIONS, getAudioPath, getSpectrogramPath } from "../src/demo-data.js";
 
 const expectedSections = [
   "add",
   "remove",
   "extract",
-  "angle-change",
-  "distance-change",
-  "room-change",
-  "angle-motion",
-  "distance-motion",
+  "angle_change",
+  "distance_change",
+  "room_change",
+  "angle_motion",
+  "distance_motion",
+  "multi",
 ];
 
-test("demo data includes all requested editing sections", () => {
-  assert.deepEqual(DEMO_SECTIONS.map((section) => section.id), expectedSections);
+test("demo data includes all displayed editing sections", () => {
+  assert.deepEqual(SECTIONS.map((section) => section.id), expectedSections);
 });
 
-test("every sample exposes FOA ground truth and ours plus stereo baselines", () => {
-  const methods = METHOD_ORDER.map((method) => method.id);
-  assert.deepEqual(methods, ["gt", "ours", "zeta", "audioeditor", "sdedit", "smartdj"]);
+test("method definitions expose FOA source and ours plus stereo baselines", () => {
+  assert.deepEqual(METHODS.map((method) => method.id), ["origin", "sdedit", "audioeditor", "smartdj", "ours"]);
+  assert.deepEqual(METHODS.filter((method) => method.kind === "foa").map((method) => method.id), ["origin", "ours"]);
+  assert.deepEqual(METHODS.filter((method) => method.kind === "stereo").map((method) => method.id), [
+    "sdedit",
+    "audioeditor",
+    "smartdj",
+  ]);
+});
 
-  for (const section of DEMO_SECTIONS) {
+test("audio and spectrogram helpers follow the asset tree", () => {
+  assert.equal(AUDIO_ROOT, "./assets/audios");
+
+  for (const section of SECTIONS) {
     assert.ok(section.title);
-    assert.equal(section.samples.length, 3);
+    assert.ok(section.summary);
+    assert.ok(section.samples.length > 0);
 
-    section.samples.forEach((sample, index) => {
-      const expectedId = `sample-${String(index + 1).padStart(2, "0")}`;
-      assert.equal(sample.id, expectedId);
-      assert.equal(sample.outputs.gt.path, `./assets/audio/${section.id}/${expectedId}/gt_foa.wav`);
-      assert.equal(sample.outputs.gt.kind, "foa");
-      assert.equal(sample.outputs.ours.kind, "foa");
-
-      for (const baseline of ["zeta", "audioeditor", "sdedit", "smartdj"]) {
-        assert.equal(sample.outputs[baseline].kind, "stereo");
+    for (const sampleId of section.samples) {
+      for (const method of METHODS) {
+        assert.equal(
+          getAudioPath(section.id, sampleId, method.file),
+          `${AUDIO_ROOT}/${section.id}/${sampleId}/${method.file}`,
+        );
+        assert.equal(
+          getSpectrogramPath(section.id, sampleId, method.file),
+          `./assets/spectrograms/${section.id}/${sampleId}/${method.file.replace(/\.wav$/i, ".png")}`,
+        );
       }
-    });
+    }
   }
 });
