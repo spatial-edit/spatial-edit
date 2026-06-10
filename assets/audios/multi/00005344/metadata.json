@@ -15,16 +15,13 @@
   },
   "captions": [
     [
-      "Cut out the Writing from the scene.",
-      "Insert the Scissors sound ahead on the left, nearby."
+      "Remove the writing sound from the scene, and insert a nearby scissors sound ahead-left."
     ],
     [
-      "Take out the Writing.",
-      "Add Scissors audio ahead on the left, nearby."
+      "Take out the writing sound, then add scissors nearby in front-left."
     ],
     [
-      "Delete the Writing.",
-      "Place a Scissors sound ahead on the left, nearby."
+      "Delete the writing sound while placing a nearby scissors sound ahead-left."
     ]
   ],
   "original_scene": [

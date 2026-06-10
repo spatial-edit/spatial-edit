@@ -87,8 +87,8 @@ export const SECTIONS = [
     samples: ["00000360", "00006987", "00009671"],
   },
   {
-    id: "multi_task",
-    title: "Multi task",
+    id: "multi",
+    title: "Multi",
     summary: "Perform multiple tasks at once.",
     samples: ["00034713op3", "00031229op3", "00020065", "00009244op4", "00005344"],
   },
