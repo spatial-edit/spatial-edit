@@ -48,7 +48,7 @@ export const SECTIONS = [
     id: "remove",
     title: "Remove",
     summary: "Remove the specified sound event from the spatial mixture.",
-    samples: ["00005163", "00005227", "00012600", "00014933"],
+    samples: ["00005163", "00005227", "00014933"],
   },
   {
     id: "extract",

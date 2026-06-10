@@ -2,12 +2,11 @@ export const CAPTIONS = {
   add: {
     "00001948": "Add a Clapping noise ahead on the right, a short distance away.",
     "00005700": "Add a Burping and eructation sound directly to your left, nearby.",
-    "00006080": "Place the Bicycle bell sound directly in front, a moderate distance away.",
+    "00006080": "Place the Bicycle bell sound ahead in front, a moderate distance away.",
   },
   remove: {
     "00005163": "remove the Bass drum sound.",
     "00005227": "Eliminate the cow mooing sound.",
-    "00012600": "cut out the tapping clicking clanking.",
     "00014933": "Remove the Zipper (clothing) from the scene.",
   },
   extract: {
@@ -30,7 +29,7 @@ export const CAPTIONS = {
   },
   room_change: {
     "00009704": "Shrink the room to a small space.",
-    "00015514": "Switch to a huge room.",
+    "00015514": "Switch from a large room to a huge room.",
     "00016354": "Shrink the acoustic space to medium.",
   },
   angle_motion: {
@@ -46,7 +45,7 @@ export const CAPTIONS = {
   },
   multi: {
     "00034713op3": "Have the traffic and roadway noise recede from directly to your left, while adding cutlery and silverware nearby behind-left and a gunshot a short distance to the right.",
-    "00031229op3": "Make the cat meowing quieter, move the burping sound from behind-left to directly behind you, and place applause a short distance to the right.",
+    "00031229op3": "Make the cat meowing quieter, move the burping sound from behind-left to directly behind you, and place applause and cheering a short distance to the right.",
     "00020065": "Shift the shattering sound from directly behind to an elevated position behind-right, and add a cricket sound directly behind at a short distance.",
     "00009244op4": "Move the door knocking to the left and make it louder, while the accelerating engine sound travels from behind-right toward front-right and a bird chirp is added on the left.",
     "00005344": "Remove the writing sound from the scene, and insert a nearby scissors sound ahead-left.",

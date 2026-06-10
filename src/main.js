@@ -220,39 +220,38 @@ function renderSections() {
     const table = document.createElement("table");
     table.className = "audio-table";
 
-    // Table header
-    const thead = document.createElement("thead");
-    const headerRow = document.createElement("tr");
-    const thCaption = document.createElement("th");
-    thCaption.textContent = "Sample";
-    thCaption.className = "th-caption";
-    headerRow.appendChild(thCaption);
-    METHODS.forEach((method) => {
-      const th = document.createElement("th");
-      th.textContent = method.label;
-      th.className = "th-method";
-      headerRow.appendChild(th);
-    });
-    thead.appendChild(headerRow);
-    table.appendChild(thead);
-
     // Table body
     const tbody = document.createElement("tbody");
     section.samples.forEach((sampleId) => {
-      const row = document.createElement("tr");
-      row.className = "sample-row";
+      const captionRow = document.createElement("tr");
+      captionRow.className = "sample-caption-row";
 
       // Caption cell
       const captionCell = document.createElement("td");
-      captionCell.className = "caption-cell";
+      captionCell.className = "caption-cell sample-caption-cell";
+      captionCell.colSpan = METHODS.length;
       captionCell.textContent = sampleId;
-      row.appendChild(captionCell);
 
       const caption = getCaption(section.id, sampleId);
       if (caption) {
         captionCell.textContent = caption;
         captionCell.title = caption;
       }
+      captionRow.appendChild(captionCell);
+      tbody.appendChild(captionRow);
+
+      const methodRow = document.createElement("tr");
+      methodRow.className = "sample-method-row";
+      METHODS.forEach((method) => {
+        const methodCell = document.createElement("td");
+        methodCell.className = "method-label-cell";
+        methodCell.textContent = method.label;
+        methodRow.appendChild(methodCell);
+      });
+      tbody.appendChild(methodRow);
+
+      const audioRow = document.createElement("tr");
+      audioRow.className = "sample-audio-row";
 
       // Audio cells
       METHODS.forEach((method) => {
@@ -260,13 +259,13 @@ function renderSections() {
         const spectrogramPath = getSpectrogramPath(section.id, sampleId, method.file);
         const spectrogramLabel = `${section.title} ${sampleId} ${method.label} spectrogram`;
         if (method.kind === "foa") {
-          row.appendChild(createFoaPlayer(path, spectrogramPath, spectrogramLabel));
+          audioRow.appendChild(createFoaPlayer(path, spectrogramPath, spectrogramLabel));
         } else {
-          row.appendChild(createStereoPlayer(path, spectrogramPath, spectrogramLabel));
+          audioRow.appendChild(createStereoPlayer(path, spectrogramPath, spectrogramLabel));
         }
       });
 
-      tbody.appendChild(row);
+      tbody.appendChild(audioRow);
     });
     table.appendChild(tbody);
     sectionEl.appendChild(table);
