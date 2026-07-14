@@ -67,10 +67,24 @@ h1 {
   text-align: left;
 }
 
-.hero-img {
+.hero-img,
+.analysis-img {
   display: block;
-  max-width: 100%;
+  width: 100%;
   margin: 0 auto;
+}
+
+.analysis-figure {
+  width: 100%;
+  margin: 30px 0 0;
+}
+
+.analysis-caption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-align: center;
 }
 
 /* Navigation */
