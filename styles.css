@@ -263,6 +263,51 @@ h1 {
   transform: translateX(-50%);
 }
 
+/* Real-recorded FOA examples */
+.real-foa-root {
+  padding-top: 0;
+}
+
+.real-foa-section {
+  scroll-margin-top: 72px;
+}
+
+.real-foa-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  overflow: hidden;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.real-foa-card {
+  display: flex;
+  min-width: 0;
+  min-height: 126px;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px;
+  background: var(--surface);
+}
+
+.real-foa-card h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.real-foa-audio {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 36px;
+}
+
 
 /* Responsive */
 @media (max-width: 1100px) {

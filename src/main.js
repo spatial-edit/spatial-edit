@@ -124,17 +124,7 @@ function createSpectrogramImage(path, label) {
   return img;
 }
 
-function createFoaPlayer(path, spectrogramPath, label) {
-  const cell = document.createElement("td");
-  cell.className = "audio-cell";
-
-  cell.appendChild(createSpectrogramImage(spectrogramPath, label));
-
-  const audio = document.createElement("audio");
-  audio.controls = true;
-  audio.preload = "none";
-  audio.src = path; // set src so browser shows playable controls
-
+function attachFoaRenderer(audio, path) {
   let loaded = false;
   let loading = false;
 
@@ -163,8 +153,25 @@ function createFoaPlayer(path, spectrogramPath, label) {
       console.error("FOA render failed:", err);
     }
   });
+}
 
-  cell.appendChild(audio);
+function createFoaAudio(path, label) {
+  const audio = document.createElement("audio");
+  audio.controls = true;
+  audio.preload = "none";
+  audio.src = path; // set src so browser shows playable controls
+  audio.setAttribute("aria-label", label);
+  attachFoaRenderer(audio, path);
+  return audio;
+}
+
+function createFoaPlayer(path, spectrogramPath, label) {
+  const cell = document.createElement("td");
+  cell.className = "audio-cell";
+
+  cell.appendChild(createSpectrogramImage(spectrogramPath, label));
+
+  cell.appendChild(createFoaAudio(path, label));
   return cell;
 }
 
@@ -176,6 +183,7 @@ function createStereoPlayer(path, spectrogramPath, label) {
   audio.controls = true;
   audio.preload = "none";
   audio.src = path;
+  audio.setAttribute("aria-label", label);
   audio.addEventListener("play", () => {
     pauseOthers(audio);
   });
@@ -192,6 +200,20 @@ function renderNav() {
     link.href = `#${section.id}`;
     link.textContent = section.title;
     nav.appendChild(link);
+  });
+
+  const realFoaLink = document.createElement("a");
+  realFoaLink.className = "task-link";
+  realFoaLink.href = "#real_foa";
+  realFoaLink.textContent = "Real_foa";
+  nav.appendChild(realFoaLink);
+}
+
+function initializeRealFoaPlayers() {
+  document.querySelectorAll(".real-foa-audio[data-foa-src]").forEach((audio) => {
+    const path = audio.dataset.foaSrc;
+    audio.setAttribute("aria-label", audio.closest(".real-foa-card")?.querySelector("h3")?.textContent || "FOA audio");
+    attachFoaRenderer(audio, path);
   });
 }
 
@@ -275,3 +297,4 @@ function renderSections() {
 
 renderNav();
 renderSections();
+initializeRealFoaPlayers();

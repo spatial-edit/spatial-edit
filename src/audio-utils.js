@@ -19,7 +19,7 @@ function toArrayBuffer(input) {
   throw new TypeError("Expected an ArrayBuffer or typed array.");
 }
 
-export function parsePcm16Wav(input) {
+export function parseWav(input) {
   const arrayBuffer = toArrayBuffer(input);
   const view = new DataView(arrayBuffer);
 
@@ -42,8 +42,23 @@ export function parsePcm16Wav(input) {
     }
 
     if (chunkId === "fmt ") {
+      if (chunkSize < 16) {
+        throw new Error("Invalid WAV fmt chunk.");
+      }
+
+      const audioFormat = view.getUint16(chunkDataOffset, true);
+      let decodedFormat = audioFormat;
+
+      if (audioFormat === 0xFFFE) {
+        if (chunkSize < 40 || view.getUint16(chunkDataOffset + 16, true) < 22) {
+          throw new Error("Invalid WAVE_FORMAT_EXTENSIBLE metadata.");
+        }
+        decodedFormat = view.getUint32(chunkDataOffset + 24, true);
+      }
+
       fmt = {
-        audioFormat: view.getUint16(chunkDataOffset, true),
+        audioFormat,
+        decodedFormat,
         channels: view.getUint16(chunkDataOffset + 2, true),
         sampleRate: view.getUint32(chunkDataOffset + 4, true),
         bitsPerSample: view.getUint16(chunkDataOffset + 14, true),
@@ -60,8 +75,11 @@ export function parsePcm16Wav(input) {
     throw new Error("Missing WAV fmt chunk.");
   }
 
-  if (fmt.audioFormat !== 1 || fmt.bitsPerSample !== 16) {
-    throw new Error("Only 16-bit PCM WAV files are supported.");
+  const isPcm16 = fmt.decodedFormat === 1 && fmt.bitsPerSample === 16;
+  const isFloat32 = fmt.decodedFormat === 3 && fmt.bitsPerSample === 32;
+
+  if (!isPcm16 && !isFloat32) {
+    throw new Error("Only 16-bit PCM WAV and 32-bit float WAV files are supported.");
   }
 
   if (!fmt.channels || !fmt.sampleRate) {
@@ -85,7 +103,9 @@ export function parsePcm16Wav(input) {
   for (let frame = 0; frame < length; frame += 1) {
     for (let channel = 0; channel < fmt.channels; channel += 1) {
       const sampleOffset = dataOffset + (frame * fmt.channels + channel) * bytesPerSample;
-      channelData[channel][frame] = view.getInt16(sampleOffset, true) / 32768;
+      channelData[channel][frame] = isPcm16
+        ? view.getInt16(sampleOffset, true) / 32768
+        : view.getFloat32(sampleOffset, true);
     }
   }
 
@@ -93,14 +113,20 @@ export function parsePcm16Wav(input) {
     channels: fmt.channels,
     sampleRate: fmt.sampleRate,
     bitsPerSample: fmt.bitsPerSample,
+    audioFormat: fmt.decodedFormat,
     length,
     duration: length / fmt.sampleRate,
     channelData,
   };
 }
 
+// Backward-compatible export for existing callers and tests.
+export function parsePcm16Wav(input) {
+  return parseWav(input);
+}
+
 export function createAudioBufferFromWav(audioContext, input) {
-  const parsed = parsePcm16Wav(input);
+  const parsed = parseWav(input);
   const audioBuffer = audioContext.createBuffer(
     parsed.channels,
     parsed.length,
